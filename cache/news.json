@@ -1,71 +1,19 @@
 {
-  "general": [],
+  "general": [
+    {
+      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+      "source": "Google News",
+      "published": "Thu, 24 Dec 2026"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rall",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+      "source": "Google News",
+      "published": "Thu, 24 Dec 2026"
+    }
+  ],
   "per_ticker": {
-    "GOOG": [
-      {
-        "title": "How Solid Is First Solar's 58% Margin?",
-        "link": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to Se"
-      },
-      {
-        "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
-        "link": "https://finance.yahoo.com/technology/ai/articles/alphabets-waymo-faces-2-5-211422511.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Regulators are challenging the robotaxi company's safety practices."
-      },
-      {
-        "title": "Leaving Nvidia? What To Decide About Your Company Stock",
-        "link": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "If you are leaving Nvidia after many years, your paycheck stops on your last day, but your shares stay. From then on, the stock is money you live on. That brings three decisions, in order: the shares "
-      },
-      {
-        "title": "VOX ETF: Almost Half Is Meta and Alphabet",
-        "link": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "The Vanguard Communication Services ETF (VOX) rose almost 8% in the week to December 22, against about 6% for an S&amp;P 500 fund, which holds the 500 largest US companies. Its two largest holdings to"
-      },
-      {
-        "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
-        "link": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "An overlooked obstacle is shaping the next AI race."
-      },
-      {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1. - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkdOSXpDRDREdDhBT09PeHVQZ01IU3hnZ3BFcVdLMlJNU2dBOXA5QUlTR0FMSjI1U09qMkVhNE9kQmhEU0s0bXZYaTRweEZJV0d5RDJ0aWVqV3pDTVFwN2U1OUEtM2RWOWk0TEkxNEdXUkNuMEtmQ2RROWU4ZUdXaW1QVHFPV05GWVVaXzNqTWZkQzhwdWl4c3RqLXdIS0J1NmNybFpqNjZyVUlnd2JzVHJvUm96QQ?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkdOSXpDRDREdDhBT09PeHVQZ01IU3hnZ3BFcVdLMlJNU2dBOXA5QUlTR0FMSjI1U09qMkVhNE9kQmhEU0s0bXZYaTRweEZJV0d5RDJ0aWVqV3pDTVFwN2U1OUEtM2RWOWk0TEkxNE"
-      },
-      {
-        "title": "GOOG Stock $288: Helium Reviews, Then a $396M Army Deal - FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObl9rTDhxZE9QU3hlb3JJaEprcHJkenVEcGtJZC1RU0FNOWZTVjVrdHJYNDhQTXZLUzhwdHJEUXlUMHpRYjNHc2x4TWQyWGFNLURueUNsTmZ5MnhJaFVLMmF6UEZRbTlRbUR5MEgtZXJzczRCdVRydG96dTd0MUVQdHpoVXE5MURwWWFSX0RQb0FPM0hJRDRfZ0NJdTR2SjRPQk84NzliSFppQVFOTHFHZVJjQlJ0M00?oc=5",
-        "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxObl9rTDhxZE9QU3hlb3JJaEprcHJkenVEcGtJZC1RU0FNOWZTVjVrdHJYNDhQTXZLUzhwdHJEUXlUMHpRYjNHc2x4TWQyWGFNLURueUNsTmZ5MnhJaFVLMmF6UEZRbTlRbUR5MEgtZX"
-      },
-      {
-        "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXdHZ2hGV0tzMlRIbmtNbE5JTVl4NmlmVFJkR2FWaUg3ZXZXOWxPMHlib0RvLUZ6WTRYc1RCd3B4ajZfU3pmaDZjQXNpNF9ueU5xazMtYTBybG5sYl9DWUpDR0ZLbGRaMUdWQmR1YUt0VVdBSHQ3Uk9RUHY1Q0ZZdlZfbklKVXpJQldyM3c5TQ?oc=5",
-        "source": "Google News",
-        "published": "Thu, 03 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXdHZ2hGV0tzMlRIbmtNbE5JTVl4NmlmVFJkR2FWaUg3ZXZXOWxPMHlib0RvLUZ6WTRYc1RCd3B4ajZfU3pmaDZjQXNpNF9ueU5xazMtYTBybG5sYl9DWUpDR0ZLbGRaMUdWQmR1YU"
-      },
-      {
-        "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0Q2X1JNc0JXZGtSV0xiRXV5Und6VG54UmFYMGJlNHN1U2FQNWhLNTczVV9fSUhWMU1JMmdxenhwQUNPTVRTX3EzWmU2YTY0YVZSdTlvNVNlQVRoVTNXdnRkS3Y1R2Q1SjZVRlIzTTFHZUVoVFpaTXRMWmF5NVZETFBGNkJmVzR5Vndlc3F1VkZKTVhsTnc3dzFjaTRnN0NiVkJwR1pqOVlCWC1STjJPRWt6cDduY0s4VXU1VC1qSEY?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0Q2X1JNc0JXZGtSV0xiRXV5Und6VG54UmFYMGJlNHN1U2FQNWhLNTczVV9fSUhWMU1JMmdxenhwQUNPTVRTX3EzWmU2YTY0YVZSdTlvNVNlQVRoVTNXdnRkS3Y1R2Q1SjZVRlIzTT"
-      }
-    ],
     "SCO": [
       {
         "title": "Betting on Lower Oil Prices? Consider These Inverse ETFs",
@@ -82,18 +30,18 @@
         "summary": "Energy infrastructure and crude oil ETFs EMLP and SCO saw trading volumes well above average, putting both in focus."
       },
       {
-        "title": "IEA Sees Oil Market Excess in 2027: Should You Play Short Energy ETFs?",
-        "link": "https://finance.yahoo.com/energy/articles/iea-sees-oil-market-excess-150000789.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Thu, 18 Jun 2026",
-        "summary": "The IEA sees a potential oil glut in 2027 as supply rebounds faster than demand. Could inverse energy ETFs benefit from the shifting outlook?"
-      },
-      {
         "title": "ProShares Announces ETF Share Splits",
         "link": "https://finance.yahoo.com/markets/options/articles/proshares-announces-etf-share-splits-223000629.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Mon, 11 May 2026",
         "summary": "BETHESDA, Md., May 11, 2026--ProShares, a premier provider of ETFs, announced today forward and reverse share splits on 17 of its ETFs."
+      },
+      {
+        "title": "IEA Sees Oil Market Excess in 2027: Should You Play Short Energy ETFs?",
+        "link": "https://finance.yahoo.com/energy/articles/iea-sees-oil-market-excess-150000789.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 18 Jun 2026",
+        "summary": "The IEA sees a potential oil glut in 2027 as supply rebounds faster than demand. Could inverse energy ETFs benefit from the shifting outlook?"
       },
       {
         "title": "Oil\u2019s Decline Opens the Door on These 4 Sub-$30 Buys",
@@ -103,18 +51,18 @@
         "summary": "WTI crude is hovering near $99.89 a barrel, with the monthly trend down 1.4% even as weekly prices climbed 9.7% on fresh Strait of Hormuz tensions. The recent peak hit $114.58 on April 7 before easing"
       },
       {
-        "title": "SCO Dec 2026 25.000 call (SCO261224C00025000) Interactive Stock Chart - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3plTUVmZzdMcmFxRTZPeGo3YTVGNkhObnJmNFA4d1FMek1kdFlIMGZmSnBLRXo0aFhpMEdyUnRSTTZwRHRqZHE1cWFoakltOG5tOVhCdWpOLTQ5Ti1hcklPWkh5NlZlbWhMTg?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3plTUVmZzdMcmFxRTZPeGo3YTVGNkhObnJmNFA4d1FMek1kdFlIMGZmSnBLRXo0aFhpMEdyUnRSTTZwRHRqZHE1cWFoakltOG5tOVhCdWpOLTQ5Ti1hcklPWkh5NlZlbWhMTg?oc="
-      },
-      {
         "title": "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BmT3hER2thWFRQTFNLdmh1b3FiY1VERTdXcGozZ2d4VUFSb0VvZng4MGVVVWdFRWt3Zkpxbk82ODAyX2llVmJDVXM0dnZta0RQNEJ2R3hrLVR0cWFjMmhVWDhRTHRPWGYtbGU3aFZCRzhlTzZoZDJhVmhtdzhUam83eTllbHBR?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BmT3hER2thWFRQTFNLdmh1b3FiY1VERTdXcGozZ2d4VUFSb0VvZng4MGVVVWdFRWt3Zkpxbk82ODAyX2llVmJDVXM0dnZta0RQNEJ2R3hrLVR0cWFjMmhVWDhRTHRPWGYtbGU3aF"
+      },
+      {
+        "title": "SCO Dec 2026 25.000 call (SCO261224C00025000) Interactive Stock Chart - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3plTUVmZzdMcmFxRTZPeGo3YTVGNkhObnJmNFA4d1FMek1kdFlIMGZmSnBLRXo0aFhpMEdyUnRSTTZwRHRqZHE1cWFoakltOG5tOVhCdWpOLTQ5Ti1hcklPWkh5NlZlbWhMTg?oc=5",
+        "source": "Google News",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAyb3plTUVmZzdMcmFxRTZPeGo3YTVGNkhObnJmNFA4d1FMek1kdFlIMGZmSnBLRXo0aFhpMEdyUnRSTTZwRHRqZHE1cWFoakltOG5tOVhCdWpOLTQ5Ti1hcklPWkh5NlZlbWhMTg?oc="
       },
       {
         "title": "SCO 261030 21.00C (SCO261030C21000) Stock Options Chain | Quotes & News - Moomoo",
@@ -124,209 +72,216 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE56WDFQWFdQQTJHb1RIYTZyM1Z6ZEFZRjJPLWQwclhBdGRZaFNDZk5SQmYyeGFSUVR1T3l4Q0thSHZQbUdjNUN5NThwOWdoeTdSN0tldGJhaEdDY2J6U0E?oc=5\" target=\"_blank\">"
       },
       {
-        "title": "SCO Dec 2026 18.000 call (SCO261224C00018000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMW1sMlQzRWpXMjdObjZ1Q01FTEtqZW1ya3QySy1XV2p3a2txMHlnaTVmMDFfSG50QUlEaUhNR3BtdWRlVnRvclVoQ2w2WEF6ZGd3bFZ0UElUeGNITnNkN19TNkJDdEJCUGMtNDJLdw?oc=5",
+        "title": "How (SCO) Movements Inform Risk Allocation Models - Stock Traders Daily",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1BjNDJDclpIVUFmZUtwUXNUVDAwWVZndTBCYm1FdGo5TUR3RnVUYUFXS01NcnNKRU1FdDdxMUZBbHNxWnNodGtiWkxOaEhOV3J1WWVYUGxnc3pJQUZmdG9acnRiaEJNd0lVQjJURW5rMnd6RVZhY2UxcHJaWWtYYTdLWFBYZjRuRi1TdFJEV0V6a09RUjZ1OHYyQVdEX3pFS09HX3pzWnp2dzFyVGVnS2xxbWVRLWViY28yc2tPT1dsM0xC?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMW1sMlQzRWpXMjdObjZ1Q01FTEtqZW1ya3QySy1XV2p3a2txMHlnaTVmMDFfSG50QUlEaUhNR3BtdWRlVnRvclVoQ2w2WEF6ZGd3bFZ0UElUeGNITnNkN19TNkJDdEJCUGMtNDJLdw"
+        "published": "Wed, 09 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1BjNDJDclpIVUFmZUtwUXNUVDAwWVZndTBCYm1FdGo5TUR3RnVUYUFXS01NcnNKRU1FdDdxMUZBbHNxWnNodGtiWkxOaEhOV3J1WWVYUGxnc3pJQUZmdG9acnRiaEJNd0lVQjJURW"
       }
     ],
     "PLTR": [
       {
-        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
+        "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+        "link": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Palantir stock has a fan in J.P. Morgan, and could test all-time highs soon"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commerc"
       },
       {
-        "title": "Cathie Wood\u2019s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+        "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just B",
+        "link": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Cathie Wood\u2019s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock\u2019s December "
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Stanley Druckenmiller is buying Palantir stock again, and a closer look at the company's accelerating growth and valuation trajectory offers some clues as to why."
       },
       {
-        "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nears-record-high-183454993.html?.tsrc=rss",
+        "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Palantir's Commercial Business Is Outgrowing Government Sales. Why Investors Are Watching"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The biggest winners emerged from an overlooked AI opportunity."
       },
       {
-        "title": "Not Nvidia. Not Palantir. The Hottest Big Stock of 2026 Is a Vaccine Maker -- Recently Up 720%!",
-        "link": "https://www.fool.com/investing/2026/12/23/not-nvidia-not-palantir-hottest-big-stock-2026-is-vaccine-maker-recently-up-720/?.tsrc=rss",
+        "title": "Insider Selling on Palantir Spooks the Crowd; It Hasn\u2019t Slowed My Buying",
+        "link": "https://247wallst.com/investing/2026/12/24/insider-selling-on-palantir-spooks-the-crowd-it-hasnt-slowed-my-buying/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Don't expect another 720% gain in 2027, but the company's future is quite promising."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Palantir's CEO, CTO, and CFO keep selling shares while one director keeps unloading every month. So why does this investor keep buying, and what did he see in the filings that the panicked crowd misse"
       },
       {
-        "title": "Open-Source Intelligence (OSINT) Fusion for Defense Intelligence Market Forecast to Grow from $5.68 Billion (2026) to $9",
-        "link": "https://finance.yahoo.com/technology/ai/articles/open-source-intelligence-osint-fusion-151500676.html?.tsrc=rss",
+        "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
+        "link": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "AI-powered intelligence fusion, real-time battlefield situational awareness and multi-domain defense data integration drive demand, with North America the dominant region in 2025.Dublin, Dec. 23, 2026"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "JPMorgan backs Palantir for 2027 while Burry reportedly shorts it again, but fast growth and a strong balance sheet make me lean toward buying in small amounts."
       },
       {
-        "title": "What Just Happened To PLTR Stock? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW5pbGVXUlp5V0psckpqM2E1d0s0U0hUbTBqbDduWDdJcWJldFVERFl0M1k2WE84eUJPemkxZEVtQjdjem8talRYS0dtZDZWUTI4QmY1bmNLWXZ4LUJwWGFVX0Jnc2tHSTZpemZmWkt0dXJtekdXYTR3ZG5tMlMxdlphWnIxWGlobmtZWFhLVlYtczQ?oc=5",
+        "title": "What Palantir Technologies (PLTR) Doubters Overlooked - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1FkVU1PTG5ucVlGNjFtS0Fpd0VnSkRta0J0b25rSm95UDA1TWYxTklBVk9GZDY3VTlwckNJRHpGM0QzZXVVc2owcjJvemphYTFoTF9SNW5pcGxCYmREVHFwaDU0RHA0Q0VQTlg0ZnJ1cGNFbElTZFRHZU13alhnX1d0blZMdlBDd0JrVzkzVU1hbkt0RXdHY21hODJiMWUtVVZLeGNBMW12ZjI2VFlzbg?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1FkVU1PTG5ucVlGNjFtS0Fpd0VnSkRta0J0b25rSm95UDA1TWYxTklBVk9GZDY3VTlwckNJRHpGM0QzZXVVc2owcjJvemphYTFoTF9SNW5pcGxCYmREVHFwaDU0RHA0Q0"
+      },
+      {
+        "title": "Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth (NASDAQ:PLTR) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUxOMi1DWjhtM2hQM1BMTEdqXzFJMk9lTDRkMXBJYmhtUmhGcF9tQlhJR3FlQ2FsendaLVNDQUZ6R240QndYamEzbFFETGdPM19DeFY2TzdKc24tTGE4Vm52U3BwWjdJbjBpakdFbDg1dWJ5SlY3SzEwR0FRRFFVRTFUbS04TkZFTDR0QW5ZSmtWMjFJM3haMl9iS28waEVyVW1kZktCMnY1V0JU?oc=5",
         "source": "Google News",
         "published": "Tue, 22 Dec 2026",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW5pbGVXUlp5V0psckpqM2E1d0s0U0hUbTBqbDduWDdJcWJldFVERFl0M1k2WE84eUJPemkxZEVtQjdjem8talRYS0dtZDZWUTI4QmY1bmNLWXZ4LUJwWGFVX0Jnc2tHST"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUxOMi1DWjhtM2hQM1BMTEdqXzFJMk9lTDRkMXBJYmhtUmhGcF9tQlhJR3FlQ2FsendaLVNDQUZ6R240QndYamEzbFFETGdPM19DeFY2TzdKc24tTGE4Vm52U3BwWjdJbjBpakdFbD"
       },
       {
-        "title": "Palantir Stock: I'm Starting To See The Appeal (NASDAQ:PLTR) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHM2WW1qUGVRWE80NlcyRFhLN0hHeDhxaXA4dUZ4RGN2N05UT0wwc1pqUm42aGpaU3RtbHZua0M1M2UwX2pXVVpzMVFEZ19QbUxXZEhYaWpQdUYzb0NvMDVhc2tTVTdnc004aENQeEpPYU9EUmVKekpNSUNXM0RkQXJjYjZJUndYWVdtQzFwVWR2SGJiQ0Y5TFJkTEdnM0U?oc=5",
+        "title": "Palantir Technologies Inc. (PLTR) Stock Forecasts - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGpfWVo0YlZva2NSYzI5MEpTTkJjNktDcGdoeUxJay11UnlHWElwNVgzWER5bkhqeU5vOTVTUlFyVWZIN3lkMDNkLWhzbm9oVmpySFVXclF6V1Z3UVlocXo3SWNvQWJTTmxGUEhZMm1iekNMeTRoRlpJeUFJUXJFbUhtMWNFOXR3NDF0aC0tTVc?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxObHM2WW1qUGVRWE80NlcyRFhLN0hHeDhxaXA4dUZ4RGN2N05UT0wwc1pqUm42aGpaU3RtbHZua0M1M2UwX2pXVVpzMVFEZ19QbUxXZEhYaWpQdUYzb0NvMDVhc2tTVTdnc004aENQeE"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGpfWVo0YlZva2NSYzI5MEpTTkJjNktDcGdoeUxJay11UnlHWElwNVgzWER5bkhqeU5vOTVTUlFyVWZIN3lkMDNkLWhzbm9oVmpySFVXclF6V1Z3UVlocXo3SWNvQWJTTmxGUEhZMm"
       },
       {
-        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027 - Schaeffer's Investment Research",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycFI1VDNxcjBVOElULUlPckJmRTJOeEFTcXo3YzNGZzFfcHFmV3BQMlZST0ZzVVhmMVpBN3pnWEdRVF9jU0dpSHduY0UxbWl6a2FL?oc=5",
+        "title": "What Just Happened To PLTR Stock? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckc5OXZZTHZNR0k1Vl9xQ19jM013WndKUnE1OUJ1Zk1GTlh5STF5LWwya1ZkQW5MTUl0S1ZxSWVUYXdzSDU3dlYwLWxZcTMzX1EtX0MtQmI1eE1ERlZmQ01kMUJfc01UUF9UZjl4aEVVX3Bwd3ltdmxmUkdJeVBCT0ZlM3NnQ0VnRXBVX1dWQzl3V3psQ2NYOA?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnE5aVNKUVkwRHhydWFUTkJLd19qTklIT2U3WWFhTkFseW14QmhJM0R6WkpGSE54MEVGamRZTVFBTjlvaVF6VVRMT29LSHhaQ1FqWm5QOVpHZXhsNnRvRHBVRWZQQWJMcEk1cFJycF"
-      },
-      {
-        "title": "Stock Futures Mixed Ahead Of Key Inflation Data \u2014 NVDA, PLTR, ANT, CSCO In Focus - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0"
+        "published": "Tue, 22 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPckc5OXZZTHZNR0k1Vl9xQ19jM013WndKUnE1OUJ1Zk1GTlh5STF5LWwya1ZkQW5MTUl0S1ZxSWVUYXdzSDU3dlYwLWxZcTMzX1EtX0MtQmI1eE1ERlZmQ01kMUJfc01UUF9UZjl4aE"
       }
     ],
-    "ATOM": [
+    "IREN": [
       {
-        "title": "Atomera: 3 Key Takeaways for Long-Term Investors",
-        "link": "https://www.fool.com/earnings/takeaways/2026/12/05/atomera-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
+        "link": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Sat, 05 Dec 2026",
-        "summary": "Memory engagements now span DRAM and NAND flash, broadening the range of potential applications."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "A holiday bounce can't hide a brutal year for IREN shareholders. Between a $4 billion revenue target, a slipping supplier timeline, and billions in unfunded spending, the road back to $20 hinges on a "
       },
       {
-        "title": "Atomera to Participate in the 17th Annual Craig-Hallum Alpha Select Conference",
-        "link": "https://finance.yahoo.com/technology/articles/atomera-participate-17th-annual-craig-113000819.html?.tsrc=rss",
+        "title": "IREN Emerges as a Top 2027 Pick Despite Jim Cramer\u2019s Skepticism",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/iren-emerges-top-2027-pick-124623114.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Mon, 16 Nov 2026",
-        "summary": "Atomera Incorporated (NASDAQ: ATOM), a semiconductor materials and technology licensing company, today announced that it will participate in the 17th Annual Craig-Hallum Alpha Select Conference on Tue"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "We just published the list of Jim Cramer vs. Wall Street: 10 Stocks They Disagree On, and IREN Limited (NASDAQ:IREN) ranked 6th on this list. The recent sell-off in the US stock market has exposed dif"
       },
       {
-        "title": "Atomera Inc (ATOM) Q3 2026 Earnings Call Highlights: Zero Revenue, Wider Loss, but Expanding ...",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/atomera-inc-atom-q3-2026-110539500.html?.tsrc=rss",
+        "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+        "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 04 Nov 2026",
-        "summary": "Atomera Inc (ATOM) posted no Q3 2026 revenue and a $6 million GAAP net loss, while advancing gate-all-around engagements, extending MST into DRAM and NAND, and signing a GaN-on-silicon JDA with IQE."
-      },
-      {
-        "title": "Atomera (ATOM) Q3 2026 Earnings Call Transcript",
-        "link": "https://www.fool.com/earnings/call-transcripts/2026/10/30/atomera-atom-q3-2026-earnings-call-transcript/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Fri, 30 Oct 2026",
-        "summary": "Zero Q3 revenue, but three gate-all-around developers now engaged."
-      },
-      {
-        "title": "Atomera Q3 Earnings Call Highlights",
-        "link": "https://www.marketbeat.com/instant-alerts/transcript-atomera-q3-earnings-call-highlights-2026-10-29/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Thu, 29 Oct 2026",
-        "summary": "Atomera (NASDAQ:ATOM) reported no revenue for the third quarter of 2026, while management highlighted progress across its Gate-All-Around logic, memory, power, RF and gallium nitride-on-silicon initia"
-      },
-      {
-        "title": "ATOM Apr 2027 5.000 put (ATOM270416P00005000) interactive stock chart - Yahoo Finance UK",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XbVAyR2NKRGtzV3hjTDVlUUJiVll1MFdBOUoyTFEzWldxYUJHOFVSaEt3cnZwZzRtbEV1UVQ2MllEUkpuNXI4ekc5dEdNejgyLTNvLVNGUF9GdlBXZDRwNzFtU093bXoyQS1CVDJn?oc=5",
-        "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5XbVAyR2NKRGtzV3hjTDVlUUJiVll1MFdBOUoyTFEzWldxYUJHOFVSaEt3cnZwZzRtbEV1UVQ2MllEUkpuNXI4ekc5dEdNejgyLTNvLVNGUF9GdlBXZDRwNzFtU093bXoyQS1CVDJn?o"
+        "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the m"
       },
       {
-        "title": "Warren Buffett Compared AI to the Atom Bomb. Here's How Berkshire Hathaway's Portfolio Is Positioned. - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUM0TnRVZlJVdjZsV1FBU1lCRlh6U293T01uXzVJbWM0VFZ3Rm1GSG43eDY2WTNzYVhRdTM2eWltY2cwUmRFNGliZE5UMVkzQ0RQVl82Uk1FYnJ1S2FYTThXLU9fdTktQWFWVFlaRE5qZTNtaTRrUkl4WFpwNDE0M0IzSVdfOUpEVjN2YmgxRHVfU1dIbDA5bWliam84MV8yNkRPQzhQTlVmWTRwX29HVDEwLVhRbklWR2plckVncWpPalNDQ3lPblZCMGhkN3FSUGFjX1VRSEstQQ?oc=5",
-        "source": "Google News",
-        "published": "Sat, 19 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUM0TnRVZlJVdjZsV1FBU1lCRlh6U293T01uXzVJbWM0VFZ3Rm1GSG43eDY2WTNzYVhRdTM2eWltY2cwUmRFNGliZE5UMVkzQ0RQVl82Uk1FYnJ1S2FYTThXLU9fdTktQWFWVFlaRE"
+        "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "IREN (NasdaqGS:IREN) just brought its first managed services capacity online at the Mackenzie data center in British Columbia, handing a live AI Cloud environment to a customer using NVIDIA B300 GPUs."
       },
       {
-        "title": "Atomera Incorporated (ATOM) Stock Price, News & Analysis - StockTitan",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93TXliMGtVa3dEeS0xU2FqWUthUGxvU1l1QUEyZUFSM092R29NWkVPcHoteXQ5YmNmMnkwZVBLRFRBY0pOajVSR0c1c2Jfbi1YRTc0?oc=5",
-        "source": "Google News",
-        "published": "Fri, 18 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE93TXliMGtVa3dEeS0xU2FqWUthUGxvU1l1QUEyZUFSM092R29NWkVPcHoteXQ5YmNmMnkwZVBLRFRBY0pOajVSR0c1c2Jfbi1YRTc0?oc=5\" target=\"_blank\">Atomera Incorpo"
+        "title": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-339-upside-203853657.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "A $20.3 billion AI backlog keeps analysts bullish."
       },
       {
-        "title": "ATOM Jan 2029 2.500 put (ATOM290119P00002500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qd251T2xqanNDZnM5aHZRcjc1SGt3bjN3MmFRRkpWRnljV3FfQWNBOWpEZndEZWUwRkd5X3ZseFI4eVhjamJNUTBhamowNGpYZGRCMnd5UE54cUdNbzVoQVlRLWN1Ym1LdVl3VzZ3?oc=5",
+        "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20? - Yahoo Financ",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2FFcHRKNENuQ2pFTGpMMVpDTFpRc1RwYlBtLUc2VXJ6YUw0OElycVQtTmNNMG9tM1RJdVdlTVhpY00tX0xpaFdENHNFbVJ6UjBDRndkQ1kzOWRUNlhxd2phMENRVnN5MmVVX1VxMDZIazBHOHpkQzhoeUpGWmdiT2haY0czd1NMTGEtNFlKYVpaU00wX056Mw?oc=5",
         "source": "Google News",
-        "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1qd251T2xqanNDZnM5aHZRcjc1SGt3bjN3MmFRRkpWRnljV3FfQWNBOWpEZndEZWUwRkd5X3ZseFI4eVhjamJNUTBhamowNGpYZGRCMnd5UE54cUdNbzVoQVlRLWN1Ym1LdVl3VzZ3?o"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2FFcHRKNENuQ2pFTGpMMVpDTFpRc1RwYlBtLUc2VXJ6YUw0OElycVQtTmNNMG9tM1RJdVdlTVhpY00tX0xpaFdENHNFbVJ6UjBDRndkQ1kzOWRUNlhxd2phMENRVnN5Mm"
+      },
+      {
+        "title": "Stocks to Watch Recap: Anthropic, IREN, Vistra - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd01GRFdJODhMdUNQUHNEVFB6OFVYUndtQ0JOc2R1aVBla29keGEtUlJyNjJ0cUF4VG00NjB5TUdsd1gyQ1VnNm1FSjVwelYyTnAwMGowT0hlZS1OWjNiSVBCcUJWQTI5a2VzNzdkR0xWZE80NHNyU2ktM1lwN0xUTlk?oc=5",
+        "source": "Google News",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd0"
+      },
+      {
+        "title": "The 1 Simple Reason to Buy IREN Stock - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tR2EtUWM2SWNnSmdVNGNPdnRrRlF5bzY3MndTTk02TVptd0wyLWNoRzVtbEZ1em90MVVtSVdxUGhyODhCVW9MWVg5T1VPTm5kYzhVOEotNmt4ODJHZjhXZjNNR0tGWnI0M0Q1SEoyNA?oc=5",
+        "source": "Google News",
+        "published": "Tue, 01 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8tR2EtUWM2SWNnSmdVNGNPdnRrRlF5bzY3MndTTk02TVptd0wyLWNoRzVtbEZ1em90MVVtSVdxUGhyODhCVW9MWVg5T1VPTm5kYzhVOEotNmt4ODJHZjhXZjNNR0tGWnI0M0Q1SEoyNA"
+      },
+      {
+        "title": "Why is IREN stock climbing today? - Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTkdqa2J2alA2SVNCZEFMR2NHZGxGRjkyQ1c2QnF3Rm1NVkRKV2NSWkNfR0VfeGUtbjhodURuZEdGNFl2TTlNQ2VibW5PRU5wdFdqSUI3LWRZZnlWLUFNRXNxd3k5WlZ1UU9vVkxfM0I5RWh3RzZZcHVDbFdpZURCbnNxWFJQRl9kLUxoaWViT3dKMG1aZ0ZyQlBn?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTkdqa2J2alA2SVNCZEFMR2NHZGxGRjkyQ1c2QnF3Rm1NVkRKV2NSWkNfR0VfeGUtbjhodURuZEdGNFl2TTlNQ2VibW5PRU5wdFdqSUI3LWRZZnlWLUFNRXNxd3k5WlZ1UU9vVkxfM0"
       }
     ],
-    "SOFI": [
+    "LULU": [
       {
-        "title": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-sofi-stock-may-look-141046972.html?.tsrc=rss",
+        "title": "Lululemon Is Exiting Footwear. These 2 Shoe Stocks Could Pick Up the Slack.",
+        "link": "https://www.fool.com/investing/2026/12/24/lululemon-is-exiting-footwear-these-2-shoe-stocks-could-pick-up-the-slack/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "SoFi Technologies has had a rough patch this year, with the share price falling 52.7% year to date, which puts a spotlight on whether the capital it deploys is really pulling its weight. The question "
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Lululemon is giving up on shoes, and two premium sneaker makers could be waiting by the door for its shoppers."
       },
       {
-        "title": "Wall Street Analysts See a 55.62% Upside in SoFi Technologies (SOFI): Can the Stock Really Move This High?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-55-135502723.html?.tsrc=rss",
+        "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-lululemon-athletica-lulu-getting-221047259.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
-        "summary": "The mean of analysts' price targets for SoFi Technologies (SOFI) points to a 55.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement amon"
+        "summary": "lululemon athletica (LULU) has just been added to both the Russell 2500 Index and the Russell 2500 Value Benchmark, spotlighting a stock that has had a difficult year and is now under closer instituti"
       },
       {
-        "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop",
-        "link": "https://www.fool.com/investing/2026/12/23/usd1000-invested-sofi-stock-at-2022-low-worth-about-usd3000-even-after-drop/?.tsrc=rss",
+        "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins i",
+        "link": "https://www.fool.com/coverage/better-buy/2026/12/23/coca-cola-vs-lululemon-athletica-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
-        "summary": "The market\u2019s biggest and best opportunities often require you to tolerate an unnerving degree of volatility."
+        "summary": "Coca-Cola's resilient business and Lululemon's ongoing turnaround present investors with two very different opportunities as 2027 approaches."
       },
       {
-        "title": "PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend?",
-        "link": "https://www.fool.com/coverage/charts/2026/12/22/paypal-vs-sofi-technologies-which-financial-services-provider-enjoys-the-superior-revenue-trend/?.tsrc=rss",
+        "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
+        "link": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "Lululemon and Nike both got crushed in 2026, but one stock stands out as the better buy for 2027."
+      },
+      {
+        "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since ",
+        "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-these-retail-consumer-and-fintech-stocks-while-separate-data-shows-best-holiday-sales-since-2022/cNdhvYmRaIW?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Tue, 22 Dec 2026",
-        "summary": "SoFi Technologies' revenue peaked in the quarter ended Sept. 30, 2026, while PayPal's revenue rose in four of seven sequential quarters over the same period."
+        "summary": "The \u2018Big Short\u2019 investor bought more of consumer firms Lululemon, Birkenstock, JD.com and fintech firm PayPal on Tuesday."
       },
       {
-        "title": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027.",
-        "link": "https://www.barchart.com/story/news/9397015/sofi-was-in-the-penalty-box-this-year-heres-what-sofi-stock-investors-can-expect-in-2027?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "SoFi lost around half of its market cap this year and is underperforming the market by a wide margin. However, the valuation is quite reasonable here, even as the macro environment is not supportive."
-      },
-      {
-        "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONU9TbXVzWDgtWDI1cXFNdXdvaFUzYVlZMjV5VWNwbU5nUjluNjhDcnFiRV9oa00xaDczUzZqZTFxVm9lT0prZGlpNzNoNTJSZ2lrcWRNOENqTHBXNmVxTktLcUxnSm9CVTlfcXBOM05odlRJMmpCWDBXVjdNa3piVEZhM3BTTVdNVDNURHlQeG9KRUQ0?oc=5",
+        "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVhkODA0UGRucV92ZFhUemlpUmlOajg0ck5sczhoZl9aa0V3QVhPR0Q4MTIzSmRzYzdDT09QS1lkVHMzaWhpQkJibWZNdFNvX3NEamd3Qmo3ZEVsREZkQTJjS29lVHVSanRXY1R2TjU3WVExemg4MFJ3ZmNaeHJaVkgwc1JET2dLUEFzWUFNY0tPWmlndUIxdkwySVFFcmFGZzFZ?oc=5",
         "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONU9TbXVzWDgtWDI1cXFNdXdvaFUzYVlZMjV5VWNwbU5nUjluNjhDcnFiRV9oa00xaDczUzZqZTFxVm9lT0prZGlpNzNoNTJSZ2lrcWRNOENqTHBXNmVxTktLcUxnSm9CVTlfcXBOM0"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVhkODA0UGRucV92ZFhUemlpUmlOajg0ck5sczhoZl9aa0V3QVhPR0Q4MTIzSmRzYzdDT09QS1lkVHMzaWhpQkJibWZNdFNvX3NEamd3Qmo3ZEVsREZkQTJjS29lVHVSanRXY1R2Tj"
       },
       {
-        "title": "PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend? - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEE2Vmk4TGRDa2RKd0VyN0VRc0RlQzdLNkZJZnY0WG5kR0RyVzcwSUNGWThMOGFNdThkUkppRzRBSzR3cm9sRUI4UG94OWZFNlNCcm9vUV9ha0VNeEhCcWFhQ0F5ZVJBU3VmSkZuMzg0YVhrTXZEMjluYndzZ1U2Mi1tLU9hUU41VGtoYXhBX3Y5MldxWGxMbVNuNWxGaUdOMldvc1owbks2aGFrNmlZVUxNd2E3QjFOYkFFV0lkcUYxTWFxLUZiM2hEOG5QRlFlVmZ5X0hzLUpZSGxT?oc=5",
+        "title": "LULU Stock Heads For Worst Year Since 2008: Lululemon Cuts Outlook, Plans Product Overhaul As CEO Admits Its Bestselling",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU5QVGZ3UXpDV0toZWRhQXpxeUI3S0hhR2luOE9ZelR1THZjRW40di1NU2RPcllNNVhXNjdfaFA2WFZuLUZaNE4wN09oVGQ2b0w0X2dZWjVRcUxJbDJRV3VMVTR0UU02VkZTSER1VUNhdVcxWmxqM2h4RThqWXRNeWpYX05jT2RxTkNYQ2xVcE4waGY0NHA3a1gzYjlmU0I4UDQxVlYzUjdEc2Z1UXdTdUw1eGZkQVMzUDhWYTFrUnFsQjZJTWtaNTJLdGxMNzJrR0hHVElMVXM1NExH?oc=5",
         "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEE2Vmk4TGRDa2RKd0VyN0VRc0RlQzdLNkZJZnY0WG5kR0RyVzcwSUNGWThMOGFNdThkUkppRzRBSzR3cm9sRUI4UG94OWZFNlNCcm9vUV9ha0VNeEhCcWFhQ0F5ZVJBU3VmSkZuMz"
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU5QVGZ3UXpDV0toZWRhQXpxeUI3S0hhR2luOE9ZelR1THZjRW40di1NU2RPcllNNVhXNjdfaFA2WFZuLUZaNE4wN09oVGQ2b0w0X2dZWjVRcUxJbDJRV3VMVTR0UU02VkZTSER1VU"
       },
       {
-        "title": "What's Going On With SoFi Stock Monday? - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXVWOUVUeGxOTVFBSER1SVJhUjFvZmpzaEYtN0U0YURZdl9sNHl3RmJqakhnUHRXb1ZOR2xBQ0NTYlY4MVB0dWlUaFExS2xQTEZTbzVuNTFTUzRkVUQ4ZzljQnBJSjZtWEFUR1kwX1UzajRISkRrLWlRTjMwem9qb282Q1JSTjZQWVZoVjVkOUNoVjFMSWVXQXpjWENad2dZcnc?oc=5",
+        "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NZVGdidzFNN3ZUMFFvS1hlSnZzWGVaQlh6VTEyUERzalpaVEJOeTM3TmRRcXFQQ1FQaG5sM2VKV2Rlem1RdVJKNEFtM3E3ZGdVRm9LTTRVSHBfckhicF9GYkRma3p0dndNcHdYQXNyZXpZUWVnc3BGWTlvZVdER1hPRGM3NFNrb3VrOGhJNFl2MzQ?oc=5",
+        "source": "Google News",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NZVGdidzFNN3ZUMFFvS1hlSnZzWGVaQlh6VTEyUERzalpaVEJOeTM3TmRRcXFQQ1FQaG5sM2VKV2Rlem1RdVJKNEFtM3E3ZGdVRm9LTTRVSHBfckhicF9GYkRma3p0dndNcHdYQX"
+      },
+      {
+        "title": "How Low Could Lululemon Stock Go In A Sell-Off? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlRmbmVKOUFXYk53M3JWV1VhSjAyMjZqcV9FN0I3dG9oeC1YdUY4ZlRhWXpwOXlFTTJYcHhocUh3TlhpcjYySTdDYXRsYVRZa3N3ZW5OQlI5NlRsMFZqa09CdWdHNWYwd1dFY00xczBpUTRpU2M0NkZSSXR5N0w4anlxMC1OLWlUUzN3N01HZ3ZvdlJTY2dESkp6M3FNbVlwcFlWY2RBdFFrQWc?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXVWOUVUeGxOTVFBSER1SVJhUjFvZmpzaEYtN0U0YURZdl9sNHl3RmJqakhnUHRXb1ZOR2xBQ0NTYlY4MVB0dWlUaFExS2xQTEZTbzVuNTFTUzRkVUQ4ZzljQnBJSjZtWEFUR1kwX1"
-      },
-      {
-        "title": "SoFi Was in the Penalty Box This Year. Here\u2019s What SOFI Stock Investors Can Expect in 2027. - Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk5yZHlpWExJWTBqekd3M3dBSG9EOG02WEVuWVhxZGJpbjF6VGpxVk9Ic0VHZWJlOVdXdGM5TXJNV0JBVXN4cThFVkg5c3JrdHI4WUFOVWhyR3plSERJVG5aVGZ0VU0?oc=5",
-        "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1DSGdoczNlZ2ZZMnpzT05xeHpGOHlqalUycEZwYmluQnZValJ6YVJzM0xUNkNsMEVreTVlNm9vQU8zMUVXb0xFRlBycDR5UHQ0VURWb3owZFU3UFAwNjFPc1dqaWRRSzY0U0ttUk"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlRmbmVKOUFXYk53M3JWV1VhSjAyMjZqcV9FN0I3dG9oeC1YdUY4ZlRhWXpwOXlFTTJYcHhocUh3TlhpcjYySTdDYXRsYVRZa3N3ZW5OQlI5NlRsMFZqa09CdWdHNWYwd1dFY00xcz"
       }
     ],
     "MCD": [
+      {
+        "title": "McDonald's answers major question for Christmas 2026",
+        "link": "https://www.thestreet.com/restaurants/mcdonalds-christmas-2026-open-home-alone-meal?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Customers may be wondering whether it will be business as usual at McDonald\u2019s on Christmas Eve and Christmas Day 2026."
+      },
       {
         "title": "Elon Musk has a new take on McDonald's burgers",
         "link": "https://www.thestreet.com/crypto/markets/elon-musk-has-a-new-take-on-mcdonalds-burgers?.tsrc=rss",
@@ -354,208 +309,6 @@
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
         "summary": "A falling share price and a 50-year streak of dividend raises have pushed a fast-food giant toward a contrarian yield list it missed last year. Before income investors pile in, they should check what "
-      },
-      {
-        "title": "McDonald's (MCD), What Is Drawing Fresh Attention Now?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-drawing-fresh-attention-080748748.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "McDonald's (MCD) is back in the political spotlight after Senator Bernie Sanders contrasted Danish McDonald's workers earning $22 per hour plus benefits with US staff making as little as $9 with limit"
-      },
-      {
-        "title": "'Home Alone' Deal Gives McDonald's Huge Week. Snoopy Also Brings Holiday Cheer. - Investor's Business Daily",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVhkWUcyWlJfWl9NLVd6bk9nc2NtaXlhWFE4V0ZOM0ZGOUpXQ1dQd29IWENlZDUyWFZlTnU3Y3dPTzFQMXJ1aThjUE9SMVo5RG1iajBqaHNScXhlUi13Ty1LeHkxU3A5MTQxQWNnV0E1UG1QNWtBTk1tUFlueTlIZ1B2UEx0bGtO?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVhkWUcyWlJfWl9NLVd6bk9nc2NtaXlhWFE4V0ZOM0ZGOUpXQ1dQd29IWENlZDUyWFZlTnU3Y3dPTzFQMXJ1aThjUE9SMVo5RG1iajBqaHNScXhlUi13Ty1LeHkxU3A5MTQxQWNnV0"
-      },
-      {
-        "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027? - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTFRZVowdTIwX19qMm9NMk1JaTJ2NFBwQjV3NkFMc0dLSU1Ub1Z2aGdaQ0tZVTNtMnNYQ295UEp1MTdpX0F3bTFhMU0xRUI0ZldlRXdkRUpCckJydW1ZZThCWXU2MzdzZXJ2R0FlLWhuMHNhcTdwaUw4V1ZtUU9fVUdQZXpQbG9zQ0JWdjdCaHZVb0pQSVhGMU8tNlhaTDBfcG5IWEpfVjF5MHhQWnRnejdmR3hhMGs2S2VLNGtFcw?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTFRZVowdTIwX19qMm9NMk1JaTJ2NFBwQjV3NkFMc0dLSU1Ub1Z2aGdaQ0tZVTNtMnNYQ295UEp1MTdpX0F3bTFhMU0xRUI0ZldlRXdkRUpCckJydW1ZZThCWXU2MzdzZXJ2R0FlLW"
-      },
-      {
-        "title": "McDonald\u2019s Looks Set to Join the Dogs of the Dow. What That Means for Income Investors. - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSy13ekliTnY0T1ZwNlEyUGd3Y2ZoODY1Um1ybnhDMVJmSlpGNU9uVkVLSzBCNFBDM2FzdW5GYVF1MXc4R29sNGgzYVA1Qll1akpJODJELThubGtWU2tVd3p1RGxMM1V5ZXRXZlRsVWc2cTZCcm5fcFNtd0VMdlpndmc1OU52aXRMMzZwQ0psVnJjNGo0ZnVGeGU1aEpzdUhBbnRvWmhrRXVPaGhiMkxIXzAxODAtV1FrVmxjNlpZYTNOdVpfek5V?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNSy13ekliTnY0T1ZwNlEyUGd3Y2ZoODY1Um1ybnhDMVJmSlpGNU9uVkVLSzBCNFBDM2FzdW5GYVF1MXc4R29sNGgzYVA1Qll1akpJODJELThubGtWU2tVd3p1RGxMM1V5ZXRXZlRsVW"
-      },
-      {
-        "title": "McDonald\u2019s Stock Hits 2-Year Low as Bear Market Turns Official - BeInCrypto",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16ajJsc2k5MHFlTU51bzJpQTY4Qk9qZXdweHRlaTFzY2Y2WHhYY04wNjZLbVU0N1ljX1ZKNXgtSWFQV21RS2FpUUg1d2lVY003dWJZMVZkRld1cUh0NDJNMHhR?oc=5",
-        "source": "Google News",
-        "published": "Sat, 19 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE16ajJsc2k5MHFlTU51bzJpQTY4Qk9qZXdweHRlaTFzY2Y2WHhYY04wNjZLbVU0N1ljX1ZKNXgtSWFQV21RS2FpUUg1d2lVY003dWJZMVZkRld1cUh0NDJNMHhR?oc=5\" target=\"_bl"
-      }
-    ],
-    "NOW": [
-      {
-        "title": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price",
-        "link": "https://247wallst.com/investing/2026/12/23/servicenow-shed-50-in-2026-wells-fargo-says-it-will-double-in-price/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "ServiceNow keeps growing revenue above 20%, yet its stock has been cut nearly in half while 44 of 49 analysts still say Buy. Is the market punishing a broken business, or misreading what AI agents mea"
-      },
-      {
-        "title": "How Sovereign Service Platform Deal At BT (LSE:BT.A) Has Changed Its Investment Story",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sovereign-platform-deal-bt-lse-020852487.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "In December 2026, BT Group announced a partnership with ServiceNow for a UK sovereign service management platform, with BT responsible for design, migration and ongoing operations for domestic busines"
-      },
-      {
-        "title": "ServiceNow (NOW) Draws Securities Class Action Over AI Subscription Disclosures",
-        "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-draws-securities-class-161029359.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "ServiceNow (NYSE:NOW) faces a new securities class action lawsuit alleging misleading disclosures tied to AI native subscription changes. The complaint claims early customer renewals linked to Service"
-      },
-      {
-        "title": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?",
-        "link": "https://247wallst.com/investing/2026/12/22/down-49-servicenow-stock-is-on-pace-for-its-worst-year-ever-time-to-buy-the-dip/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "A two-cent earnings miss from a company that almost never misses triggered the worst day in ServiceNow history. Now the market is betting on one number in 2027, and the case for a rebound hinges on it"
-      },
-      {
-        "title": "Anthropic Is Working \u201cto Replace as Many Third-Party Dependencies\u201d as It Can, Says Its CEO. That\u2019s Bad News for Salesfor",
-        "link": "https://www.tikr.com/blog/anthropic-is-working-to-replace-as-many-third-party-dependencies-as-it-can-says-its-ceo-thats-bad-news-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261222-x8967rw6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Nov. 30 that the company is replacing as many outside dependencies as it can with software it builds itself, and that Claude has sped that work up."
-      },
-      {
-        "title": "Is Now a Good Time to Buy Amazon Stock? - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRm4teDBMOG1QMHU5cWhRb1Y0S1lKbERPbkozdHhVTVV3RVhiM0ZuRG5IMko5WFhrdnQ2aWd2aUFaQmdBWXZFRE1MVWtDcW5Kc0tUTzNUV3dFa3phaV9tS2IxRlVyOTdlc29EYi15RFo1OEh2MzJGOEZZdzJpcHd4UHNNVm5VLXBo?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRm4teDBMOG1QMHU5cWhRb1Y0S1lKbERPbkozdHhVTVV3RVhiM0ZuRG5IMko5WFhrdnQ2aWd2aUFaQmdBWXZFRE1MVWtDcW5Kc0tUTzNUV3dFa3phaV9tS2IxRlVyOTdlc29EYi15RF"
-      },
-      {
-        "title": "What Matters Now For Vertiv Stock? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFKZlhrRWZObUY4MW9TM29XQlZWMF83S0ZZblVxQjVxcnprN18tMUtZT0dxT1ZuXzByNkYtNnh3RDJ1OWZhck11dHZSeW1jdU9qYjlYR3h3cDkzLXQtMExrZUdlMEZ4YWR2NzZSQkhrZDAyb0RyN0g5dkpjbWgtMkNCRmdoR2dkOHVTZW10WC1yclU?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFKZlhrRWZObUY4MW9TM29XQlZWMF83S0ZZblVxQjVxcnprN18tMUtZT0dxT1ZuXzByNkYtNnh3RDJ1OWZhck11dHZSeW1jdU9qYjlYR3h3cDkzLXQtMExrZUdlMEZ4YWR2NzZSQk"
-      },
-      {
-        "title": "Walk, don't run into stock markets right now: Strategist - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHhzeUZSLXprakVXSUMtTjg2SExUV183WGtGcUJwNUFPd0pPckdveXVWVGtmNmVPMFM3NlNYeUwyUGZaRV9ZakNfeFF5cUhBNk4zYmE5M3ZTRWpPNHJJbnhiV3dxeUNka1hCdkR1RnliNmxtRllwM3RwcTd0QVprSUZPMk1LMkRVaTI5ZERBdVJHa0FqUHRZbUpLUVg?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHhzeUZSLXprakVXSUMtTjg2SExUV183WGtGcUJwNUFPd0pPckdveXVWVGtmNmVPMFM3NlNYeUwyUGZaRV9ZakNfeFF5cUhBNk4zYmE5M3ZTRWpPNHJJbnhiV3dxeUNka1hCdkR1Rn"
-      },
-      {
-        "title": "Is Micron Stock a Buy Right Now? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWTAtaXZjY2VfNzBYcWdCMnZtOGlYdUxia2lsR2dmNVNpWURYMmdCclVsTkt5TmRUYVRGQ0w3Y1h5ck5nSWZrT0c1TFQtM1diMzJPbnR6anowUmstUGhsbFdWTk5ldjNHZy04dw?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWTAtaXZjY2VfNzBYcWdCMnZtOGlYdUxia2lsR2dmNVNpWURYMmdCclVsTkt5TmRUYVRGQ0w3Y1h5ck5nSWZrT0c1TFQtM1diMzJPbnR6anowUmstUGhsbFdWTk5ldjNHZy04dw?oc="
-      }
-    ],
-    "IREN": [
-      {
-        "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the m"
-      },
-      {
-        "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "IREN (NasdaqGS:IREN) just brought its first managed services capacity online at the Mackenzie data center in British Columbia, handing a live AI Cloud environment to a customer using NVIDIA B300 GPUs."
-      },
-      {
-        "title": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-339-upside-203853657.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "A $20.3 billion AI backlog keeps analysts bullish."
-      },
-      {
-        "title": "An IREN Stock Plunge Is Taking Shares Near 52-Week Lows: How to Play IREN Here",
-        "link": "https://www.barchart.com/story/news/9414845/an-iren-stock-plunge-is-taking-shares-near-52-week-lows-how-to-play-iren-here?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "IREN shares are now hovering near the 52-week low. Options data suggests IREN stock is worth buying at current levels."
-      },
-      {
-        "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics\u2014I\u2019m Buying Anyway",
-        "link": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Debt has exploded, shares have cratered, and critics are circling. Yet one investor sees the same filings as proof that IREN owns something its richer rivals can only rent, and he is adding to his pos"
-      },
-      {
-        "title": "How to Play IREN Stock on Its Managed-Services Win - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ203ekF4eF9veU9Yb3JzT1M5eW5FeDRlNHU5YmJDVTY5cVZiQzhicHdpZEpkY3poVU5ld2F0TXJCbnFyZVRjRTlGV3BUVkVnUDd0NGpWNlpqajNyaDJQZlRrVm5xeFpyd0pVZ0lFZm1UTWhZTGJRM3Jtdnk3NnpjZDBzUzJ1eGU2TGhJVGdOZE9RX0Uwa2NXREkycy1zUQ?oc=5",
-        "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNQ203ekF4eF9veU9Yb3JzT1M5eW5FeDRlNHU5YmJDVTY5cVZiQzhicHdpZEpkY3poVU5ld2F0TXJCbnFyZVRjRTlGV3BUVkVnUDd0NGpWNlpqajNyaDJQZlRrVm5xeFpyd0pVZ0lFZm"
-      },
-      {
-        "title": "Iren Is Down Over 80% From Its High. Here's What Has to Happen for the Stock to Double in 2027. - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZIOXNwRFhIa3o4TjYtc1c0bmV2WU1mek94T1NEMjFwWFE2VjZTQ1Z1TnZFdkxjREVHeHQtMUU4VE92U2dwVzVPbE1pUkFvT09nbDlnSkFBbmVMclZ1SGF1bldPejNldUU3dk9IS1F2NXo5VWRKVHZZd3dFV1loZXBFb2puR1llQWdOOWpCTFBGOVRySHlIYl9xZ01nUTNHMHlLU1o2R3lDWDB3Xzg1eWZhM2ttdmlaNGlhUFQyNW5qUUpvRmFfdldmY0JIMGs?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZIOXNwRFhIa3o4TjYtc1c0bmV2WU1mek94T1NEMjFwWFE2VjZTQ1Z1TnZFdkxjREVHeHQtMUU4VE92U2dwVzVPbE1pUkFvT09nbDlnSkFBbmVMclZ1SGF1bldPejNldU"
-      },
-      {
-        "title": "Stocks to Watch Recap: Anthropic, IREN, Vistra - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd01GRFdJODhMdUNQUHNEVFB6OFVYUndtQ0JOc2R1aVBla29keGEtUlJyNjJ0cUF4VG00NjB5TUdsd1gyQ1VnNm1FSjVwelYyTnAwMGowT0hlZS1OWjNiSVBCcUJWQTI5a2VzNzdkR0xWZE80NHNyU2ktM1lwN0xUTlk?oc=5",
-        "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd0"
-      },
-      {
-        "title": "'Big Short' Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock? - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWZuMWZnOW5pMXFWWVhuTzgxckFGSXNWWUhHVXpuZ0Mxd0xCNHV5bUw4aEpFZ2VJaTlRa1ktOTdTeUMtY3BGMWlYVTJJS055M1gxX1NuVXZLSjRPZmVqdTFsRVMwSTNpNmRJel9xV1J3YkZsd0kydWVzenV3NERCSzhOTTBtV1ViOHVrRks2UHJodzNoU2RQZ2xCVlVXQ2wyRXNKZjUwSDdTak1QQ21FZkZRY3ZBNmQteDZDR3NWRkdyUF9RbGF6b1lfNWptMl9DZjgzUkpRbw?oc=5",
-        "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWZuMWZnOW5pMXFWWVhuTzgxckFGSXNWWUhHVXpuZ0Mxd0xCNHV5bUw4aEpFZ2VJaTlRa1ktOTdTeUMtY3BGMWlYVTJJS055M1gxX1NuVXZLSjRPZmVqdTFsRVMwSTNpNmRJel9xV1"
-      }
-    ],
-    "QCOM": [
-      {
-        "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
-        "link": "https://www.tikr.com/blog/qualcomm-or-energy-transfer-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261223-xx96cwr5&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7."
-      },
-      {
-        "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
-        "link": "https://www.tikr.com/blog/qualcomm-keeps-sliding-tigress-financial-sees-76-upside?ref=yahoofinance&tlnk=yf-261223-6w3jvh7f&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysTigress Financial kept its Buy rating on Qualcomm on Dec. 22 and lifted its price target to $285."
-      },
-      {
-        "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
-        "link": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Most people think of Qualcomm as a phone chip company, and phones are where the bad news is, because Apple is winding down its purchases of Qualcomm's chips. Yet the part of the business growing faste"
-      },
-      {
-        "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion."
-      },
-      {
-        "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-suffers-larger-drop-214505489.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "Qualcomm (QCOM) concluded the recent trading session at $161.79, signifying a -2.03% move from its prior day's close."
       }
     ],
     "DRAM": [
@@ -595,11 +348,18 @@
         "summary": "Investing.com -- Memory\u2019s paradox: booming numbers, broken charts."
       },
       {
-        "title": "DRAM Jan 2029 58.000 call (DRAM290119C00058000) stock price, news, quote and history - Yahoo Finance UK",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyMjRDZTBBN2RpNzFGUjZpZVBxR3djZ0pmX185bjZnN2F1bmFHM2pQMndRVnl2a2lkb0ZaYklMRGRZb0J6ZThwYzB5ZlVFZVhoQzBoUzRnalE0VXpwYWRxX21WRHVFZw?oc=5",
+        "title": "DRAM Jan 2027 43.500 call (DRAM270122C00043500) stock price, news, quote and history - Yahoo Finance Australia",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PVnVDTWxaaWdSU0NVVmFyS3Rnc2lmVHJoQi1OSTE3TUhhcDZWbHZNS1lKbXRDOFhSTUxYWkQxVnZWUnhrRVZZcFhUbmNxWkhtUnc2eEt5eHJ0TnA3T3gwYVozWHoyQQ?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyMjRDZTBBN2RpNzFGUjZpZVBxR3djZ0pmX185bjZnN2F1bmFHM2pQMndRVnl2a2lkb0ZaYklMRGRZb0J6ZThwYzB5ZlVFZVhoQzBoUzRnalE0VXpwYWRxX21WRHVFZw?oc=5\" targe"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PVnVDTWxaaWdSU0NVVmFyS3Rnc2lmVHJoQi1OSTE3TUhhcDZWbHZNS1lKbXRDOFhSTUxYWkQxVnZWUnhrRVZZcFhUbmNxWkhtUnc2eEt5eHJ0TnA3T3gwYVozWHoyQQ?oc=5\" targe"
+      },
+      {
+        "title": "Micron Raised Its 2028 DRAM Demand View - That Pushes The Cycle Turn Further Out (MU) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0RqYjRnVGxSeG5vSlc1amFYRnR4RE94Ui1NUEdNSVRkVXRtLVpxdkZ5WXpXZXdEOGE5bkoxUnRsMVJReUc1WWI0V0VFS2Jma1RHaXdxQVpjazRleHlULTM2bU9hb2YtalU0M2Y1U2xReWdJTUNmR3NkME5YLU5zMHJrcjQwd2NhcG1oNk5wZ3c4aEJmVTFaQTdGTkN0amJMVXNDMFVsR1pFSGtyMUgycDRUeC1lYWoxSUZ3?oc=5",
+        "source": "Google News",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0RqYjRnVGxSeG5vSlc1amFYRnR4RE94Ui1NUEdNSVRkVXRtLVpxdkZ5WXpXZXdEOGE5bkoxUnRsMVJReUc1WWI0V0VFS2Jma1RHaXdxQVpjazRleHlULTM2bU9hb2YtalU0M2Y1U2"
       },
       {
         "title": "Roundhill Memory ETF (Backpack Securities) Price: DRAM/USD Live Price Chart, Market Cap & News Today - Coingecko",
@@ -609,76 +369,308 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2NTclJSQzV0dDY5UUEtczJ2Y0FoTm0yS29zaXVUb2NZaWVsMUlkWlVFanUyMGxZaHg4Njdia1lnSElMdHFVTzh6VHBIUzZBZ1Q1STFFNmt6OS02ZDJSd0pYTXhXelFmYjJoSk9UVk"
       },
       {
-        "title": "DRAM Jan 2029 58.000 put (DRAM290119P00058000) stock price, news, quote and history - Yahoo Finance UK",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NS242ZzVWc0EtNXBfbnNTVDliZnNrZ0NTTHoxVUNJR3RKUlJxcF9FM3FNMEVKQUx6QmFUN0ZsOWNNOTJ1Q09XUVJ3TW9RajVxdTJ0c0pVMkpEVkhQR2xXWDVmM0stQQ?oc=5",
+        "title": "DRAM Jan 2027 38.000 put (DRAM270108P00038000) interactive stock chart - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtNHl0RkxVYmR0R2U5Yy1JTHoxdXEyZm0tb0tIT01CckNWeE9zME9tQVRJamxrVVp2OTA0TjhxbW5SRlRHNGEyQnFQRF9tU2xUUjZaby11NV9RemJLUXpoUzdKZkFlZjFlaWJ6UnhR?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NS242ZzVWc0EtNXBfbnNTVDliZnNrZ0NTTHoxVUNJR3RKUlJxcF9FM3FNMEVKQUx6QmFUN0ZsOWNNOTJ1Q09XUVJ3TW9RajVxdTJ0c0pVMkpEVkhQR2xXWDVmM0stQQ?oc=5\" targe"
-      },
-      {
-        "title": "DRAM Dec 2026 51.000 call (DRAM261228C00051000) interactive stock chart - Yahoo Finance Australia",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oMlF0Rnk4cnZ0ZzVPWUxqRkl2LWVVbkZDOHgyUXIxZEhDdG1wdmpFLUZlbFBIWDV3UC1zUkFwOHB5b3lYNnROVzNUQmNIZXBCdjdLaG1nNmNHWGczbEhkNUU4clh2MzlET2EtcjRB?oc=5",
-        "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1oMlF0Rnk4cnZ0ZzVPWUxqRkl2LWVVbkZDOHgyUXIxZEhDdG1wdmpFLUZlbFBIWDV3UC1zUkFwOHB5b3lYNnROVzNUQmNIZXBCdjdLaG1nNmNHWGczbEhkNUU4clh2MzlET2EtcjRB?o"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFAtNHl0RkxVYmR0R2U5Yy1JTHoxdXEyZm0tb0tIT01CckNWeE9zME9tQVRJamxrVVp2OTA0TjhxbW5SRlRHNGEyQnFQRF9tU2xUUjZaby11NV9RemJLUXpoUzdKZkFlZjFlaWJ6UnhR?o"
       }
     ],
-    "RKLB": [
+    "QCOM": [
       {
-        "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-rocket-lab-211208088.html?.tsrc=rss",
+        "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
+        "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Investing.com -- On the numbers fetched, Firefly Aerospace (FLY) looks cheaper. It trades at about 4.9x forward sales against roughly 29x for Rocket Lab (RKLB). The discount comes with real execution "
+        "published": "Thu, 24 Dec 2026",
+        "summary": "After the US House passed the MATCH Act earlier this week, new export limits on advanced AI chips and equipment increased policy risk for Qualcomm\u2019s China exposed businesses, including automotive and "
       },
       {
-        "title": "Rocket Lab Advances NASA Mission as Wall Street Sees 58% Upside",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-advances-nasa-mission-184251952.html?.tsrc=rss",
+        "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+        "link": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Rocket Lab explores opportunities in orbital refueling."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The number that should worry a Qualcomm holder is its operating margin, the share of sales left as profit after running the business. It fell to about 13% in the quarter ended September, its third dro"
       },
       {
-        "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
-        "link": "https://www.fool.com/investing/2026/12/23/tesla-spacex-rocket-lab-head-into-2027-price-where-id-buy-each/?.tsrc=rss",
+        "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
+        "link": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Investors weren't happy with Tesla, Space Exploration Technologies, or Rocket Lab stocks for most of 2026 -- but they're warming to the idea."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become "
       },
       {
-        "title": "BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/23/bwx-technologies-vs-rocket-lab-which-defense-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
+        "link": "https://247wallst.com/investing/2026/12/24/qualcomm-pays-more-and-earns-more-nokia-has-the-momentum-which-stock-is-better-for-retirees/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "BWX Technologies pairs a steady government nuclear business with about $375 million in net income over the past year, while Rocket Lab's revenue grew approximately 59%."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "One wireless patent giant rewards shareholders with a steady check, while the other is surging on AI demand but pays out cash it may not have. For investors who need their portfolio to fund real life,"
       },
       {
-        "title": "SpaceX Can Fly a 1-Kg Satellite for \u201cthe Same Cost of a Black Car,\u201d Chamath Says. Rocket Lab Should Worry",
-        "link": "https://www.tikr.com/blog/spacex-can-fly-a-1-kg-satellite-for-the-same-cost-of-a-black-car-chamath-says-rocket-lab-should-worry?ref=yahoofinance&tlnk=yf-261223-pr3mfqgg&.tsrc=rss",
+        "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+        "link": "https://www.tikr.com/blog/qualcomm-or-energy-transfer-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261223-xx96cwr5&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysChamath Palihapitiya says SpaceX can now fly a 1-kg satellite for about the cost of a black car from Heathrow to London, a day after Starship\u2019s first full recovery. SpaceX\u2019s rideshare pri"
+        "summary": "Key TakeawaysQualcomm yields 2. 2% and Energy Transfer yields 7."
       },
       {
-        "title": "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks \u2014 Rocket Lab Takes Step Toward \u2018Gas Stations\u2019 In ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1dzSDB2czQyY3gxR3JiSnVZQ3dLWTAxQkRVT3ZpLTloRnlYVDJpQkdwMmRxZUdkSDRTR2J2STcwczJzWWRFbUdTMjBMUVpMZEwxRi1IYzA5OVB4QUJsSjZkTVRGWUt3REpONXNJVm83QVJESmx5N3VGYnozZUVoQnhBMWhVUkl0QXY4YXJ6bU1Vdw?oc=5",
+        "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2Flck1FUEZSdUw0QmNBaS02SjAtUzRoRWVRWEU2QnctdkVLdDlxaVlBNW81Nm9Na1FPM09zNFRTOUdBaWt2Ujh4V3ByZWpzVkNBUFAwdWxhcndKZkxFWFNZYlFhbi1Sb0UyMzF1ZlNBTHhiSVMxX0hkNVlFdk02YmNyWlZncjk1TUdEcnk1UHR3T0picE5WUVZ1eXZVWVk4Y3c?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1dzSDB2czQyY3gxR3JiSnVZQ3dLWTAxQkRVT3ZpLTloRnlYVDJpQkdwMmRxZUdkSDRTR2J2STcwczJzWWRFbUdTMjBMUVpMZEwxRi1IYzA5OVB4QUJsSjZkTVRGWUt3REpONXNJVm"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2Flck1FUEZSdUw0QmNBaS02SjAtUzRoRWVRWEU2QnctdkVLdDlxaVlBNW81Nm9Na1FPM09zNFRTOUdBaWt2Ujh4V3ByZWpzVkNBUFAwdWxhcndKZkxFWFNZYlFhbi1Sb0UyMzF1Zl"
       },
       {
-        "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70? - ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM01OZzl3NENHdmR5N1ItUDFQSHhKcG8wYkFfTFYtSjA0Y1VaUQ?oc=5",
+        "title": "Should Qualcomm Stock Holders Sell Over A Halved Number? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFNlazVEWXoySmczWVAtNDBvOUVaSkVMbVhuOHkyQzJhc01sYWJYd3pmUnZRMFk4T1pDbVJodDVYVEhjMFo0aGFNWC1ISzhWVF9zczdlMFFBYVBnTkdsU1FuWGNRVlRZQ05LZ1IydHhBbzl6U0hvLUVGQnR6WnlmVDNqOVMtX0Q2VngxUi1CYXNQX0FpelQ5bW9ZZk1kRExLcUI2SE9CT0pMRk9VdU1VbG8zWTdfSDg?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFNlazVEWXoySmczWVAtNDBvOUVaSkVMbVhuOHkyQzJhc01sYWJYd3pmUnZRMFk4T1pDbVJodDVYVEhjMFo0aGFNWC1ISzhWVF9zczdlMFFBYVBnTkdsU1FuWGNRVlRZQ05LZ1IydH"
+      },
+      {
+        "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlJiYkhDaUJ5TVJ5M3dVYWs2aGJSSGNDRWpMYWRVXy0tbGQ4bGxCZ296ZVQ1UDEwSDJZOEtJVnpBaERnMjR0bTMxS29HY0pUVW56c1ZvQ1kzZnpFcFBVUk9zSTZ2RjRqMWxoOEh2T1phcGs0dnI0dFBrM0RNQ1BUcmJFYm9xWTl5d0pxYmlwS2tJMktPSV9fT3BOa2R1WXhnc1RrLUJoOHNWNWpO?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlJiYkhDaUJ5TVJ5M3dVYWs2aGJSSGNDRWpMYWRVXy0tbGQ4bGxCZ296ZVQ1UDEwSDJZOEtJVnpBaERnMjR0bTMxS29HY0pUVW56c1ZvQ1kzZnpFcFBVUk9zSTZ2RjRqMWxoOEh2T1"
+      },
+      {
+        "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRG9OdXBkekVURWlwQzRON1Q5WnpPV1JtS0E5cXE1Y1BDUlQ4NlQ2MDhPUnpZbG9ET2ZKTV9yQ3puME5DOHhBMGxWOG1yLXVQMVhVV1VnQzY?oc=5",
+        "source": "Google News",
+        "published": "Sat, 19 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRG9OdXBkekVURWlwQzRON1Q5WnpPV1JtS0E5cXE1Y1BDUlQ4NlQ2MDhPUnpZbG9ET2ZKTV9yQ3puME5DOHhBMGxWOG1yLXVQMVhVV1VnQzY?oc=5\" target=\"_blank\">QCOM Sto"
+      }
+    ],
+    "GOOG": [
+      {
+        "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day."
+      },
+      {
+        "title": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-why-drawing-fresh-201650382.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Alphabet (GOOGL) is back in focus after FP Markets widened trading hours for its Alphabet share CFDs, giving traders a much longer window to react to earnings headlines and AI related announcements. T"
+      },
+      {
+        "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+        "link": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commerc"
+      },
+      {
+        "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+        "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Dan Ives Sees a Powerful New Growth Engine for Alphabet Beyond Google Search"
+      },
+      {
+        "title": "Microsoft Has More Demand Than It Can Supply",
+        "link": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The usual question about Microsoft stock is whether companies will keep paying for AI. Microsoft's own figures point to a different limit. Contracts that customers have signed but Microsoft has not ye"
+      },
+      {
+        "title": "Alphabet Inc Class C - Google",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBORjk4U1pGNUpuc2xoMzIweWgzSTZZdWpzdm15N2s2MUVYV3FwckVFbUhRNGZKLWN0YndjLWRXMFE0R0lWZUFYNW1qb3BpRWlzWlBIakF3VTNBZlZZTG4tdnRFUXc2aGVU?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBORjk4U1pGNUpuc2xoMzIweWgzSTZZdWpzdm15N2s2MUVYV3FwckVFbUhRNGZKLWN0YndjLWRXMFE0R0lWZUFYNW1qb3BpRWlzWlBIakF3VTNBZlZZTG4tdnRFUXc2aGVU?oc=5\" tar"
+      },
+      {
+        "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjNpb3dLbEhYNmJaaklUOGQxMGJVaDZlQ1BjV1k4RUpRam1QeDUxQ1Vjb2g3dHprWHJBMnlpcGR2cGJTMWo2ajRrdGlIdGlEWTYtQWNZX0dlelhFMUs2V3dIYmhGd0RpQ0dzbXI1MlVPYkhUZjRWU2pRczJITHFVYkdvN3JxQ3gySWhuRWJPUVB4aFEtSnRWcFN3dDlLdw?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPMjNpb3dLbEhYNmJaaklUOGQxMGJVaDZlQ1BjV1k4RUpRam1QeDUxQ1Vjb2g3dHprWHJBMnlpcGR2cGJTMWo2ajRrdGlIdGlEWTYtQWNZX0dlelhFMUs2V3dIYmhGd0RpQ0dzbXI1Ml"
+      },
+      {
+        "title": "GOOG Stock $288: Helium Reviews, Then a $396M Army Deal - FinanceFeeds",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObl9rTDhxZE9QU3hlb3JJaEprcHJkenVEcGtJZC1RU0FNOWZTVjVrdHJYNDhQTXZLUzhwdHJEUXlUMHpRYjNHc2x4TWQyWGFNLURueUNsTmZ5MnhJaFVLMmF6UEZRbTlRbUR5MEgtZXJzczRCdVRydG96dTd0MUVQdHpoVXE5MURwWWFSX0RQb0FPM0hJRDRfZ0NJdTR2SjRPQk84NzliSFppQVFOTHFHZVJjQlJ0M00?oc=5",
         "source": "Google News",
         "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM0"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxObl9rTDhxZE9QU3hlb3JJaEprcHJkenVEcGtJZC1RU0FNOWZTVjVrdHJYNDhQTXZLUzhwdHJEUXlUMHpRYjNHc2x4TWQyWGFNLURueUNsTmZ5MnhJaFVLMmF6UEZRbTlRbUR5MEgtZX"
       },
       {
-        "title": "Rocket Lab Can Now Take On Starlink, Here's How I'm Playing It (NASDAQ:RKLB) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWVUcG1xQ1RGNDRzdkMwb0JGUUtGLWZhemw5NkVpQUVFUmdwbzVScXB2RGhGVTcxVmtlVnZHYnJ5NGRVOWRzajNTOUhJMmJCOXdQeDduOXhrUlFPaWNlZTlXbjZMUExRV3VpclpoaHF1RURaVTBBdzZrRDA3cGtNMnU3WFZ6cmd1eVlZX1JTSTBqQTVXWXNBSWRLc0l0dDdOUmc?oc=5",
+        "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXdHZ2hGV0tzMlRIbmtNbE5JTVl4NmlmVFJkR2FWaUg3ZXZXOWxPMHlib0RvLUZ6WTRYc1RCd3B4ajZfU3pmaDZjQXNpNF9ueU5xazMtYTBybG5sYl9DWUpDR0ZLbGRaMUdWQmR1YUt0VVdBSHQ3Uk9RUHY1Q0ZZdlZfbklKVXpJQldyM3c5TQ?oc=5",
+        "source": "Google News",
+        "published": "Thu, 03 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXdHZ2hGV0tzMlRIbmtNbE5JTVl4NmlmVFJkR2FWaUg3ZXZXOWxPMHlib0RvLUZ6WTRYc1RCd3B4ajZfU3pmaDZjQXNpNF9ueU5xazMtYTBybG5sYl9DWUpDR0ZLbGRaMUdWQmR1YU"
+      }
+    ],
+    "NOW": [
+      {
+        "title": "ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold",
+        "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "ClearBridge Investments, a global equity manager, recently published third-quarter 2026 commentary for its \u201cSelect Strategy\u201d. The letter can be downloaded here. The Strategy underperformed due to weak"
+      },
+      {
+        "title": "ServiceNow Lost Half Its Value, Not Its Customers",
+        "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk w"
+      },
+      {
+        "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
+        "link": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysServiceNow stock is down 46. 5% in 2026, a deeper slide than Salesforce or Adobe, even though third-quarter revenue grew 20."
+      },
+      {
+        "title": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price",
+        "link": "https://247wallst.com/investing/2026/12/23/servicenow-shed-50-in-2026-wells-fargo-says-it-will-double-in-price/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "ServiceNow keeps growing revenue above 20%, yet its stock has been cut nearly in half while 44 of 49 analysts still say Buy. Is the market punishing a broken business, or misreading what AI agents mea"
+      },
+      {
+        "title": "How Sovereign Service Platform Deal At BT (LSE:BT.A) Has Changed Its Investment Story",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sovereign-platform-deal-bt-lse-020852487.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "In December 2026, BT Group announced a partnership with ServiceNow for a UK sovereign service management platform, with BT responsible for design, migration and ongoing operations for domestic busines"
+      },
+      {
+        "title": "Is Netflix Stock Cheap Right Now? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mREUyVWVQLWR0VFpELXVsLUc0SHhMR0l0VGJwSXlSbW9qeHNGaFNHZFRxeEVIUW9WYlA5ZDJsdEhhcTAwS3VHaXJUVkFiV0N2MXp2SHlkcktKWGtTN202WXZPd3lueUdMcjdPelNR?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1mREUyVWVQLWR0VFpELXVsLUc0SHhMR0l0VGJwSXlSbW9qeHNGaFNHZFRxeEVIUW9WYlA5ZDJsdEhhcTAwS3VHaXJUVkFiV0N2MXp2SHlkcktKWGtTN202WXZPd3lueUdMcjdPelNR?o"
+      },
+      {
+        "title": "Is Now the Time to Buy MercadoLibre Stock? - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1pqYV9TOVNsamFsWjFvekZKN2pMd0pOZ25HTDBlbVowQ193N2p6cGRTd3FKR2VneWxrMGVoV0tBT0EyUWZkdzhnOGllRDEzLUxjQUtDbVpvTDlnSTd5blc0ZnpydTBnLXdDYS12b3JTWUNmWE9tZnR1dnlMYnU0OFR6eWFMMVI2N2ltXw?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1pqYV9TOVNsamFsWjFvekZKN2pMd0pOZ25HTDBlbVowQ193N2p6cGRTd3FKR2VneWxrMGVoV0tBT0EyUWZkdzhnOGllRDEzLUxjQUtDbVpvTDlnSTd5blc0ZnpydTBnLXdDYS12b3"
+      },
+      {
+        "title": "Is Now the Time to Buy MercadoLibre Stock? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFoyRmxSZUFMV0s3cUZWUzhpdTNsczhWbXpoS0JzeGRRNzBBc1RzNHpjcl9TZ3VtbzB4eHFtdXkyZ2hDbTlXUEt5SUFYWkVYQzZIbTNuWGpBaUtFWUl5Y24xYU1vRHY4TzFMdlc2eEJXN0FBMFh5TzlNcmRzN3FXdGxUSU5CVEpfSG96cXFOaUktNVhNNkdic3gyMDc?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFoyRmxSZUFMV0s3cUZWUzhpdTNsczhWbXpoS0JzeGRRNzBBc1RzNHpjcl9TZ3VtbzB4eHFtdXkyZ2hDbTlXUEt5SUFYWkVYQzZIbTNuWGpBaUtFWUl5Y24xYU1vRHY4TzFMdlc2eE"
+      },
+      {
+        "title": "What Matters Now For Super Micro Stock? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFBnU3lyZzItaEhiX0JnQ3VUeGU3d29aNzFpakxJbmhoY3ZEaGExdEJlRURTUmxZeDlPekRBSmk2cnJHa1luQ1ZsUXRJZnFBVnl4VC00R2V5YTM4dzlNeThPZERLejI1YnBCX2FwaXJCNEMtM3Jna1AxcnExbTVicEcwaXl1aDBteVRlWHVZS3M0SGtSSU5PWG1kMml6Y2Va?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxORFBnU3lyZzItaEhiX0JnQ3VUeGU3d29aNzFpakxJbmhoY3ZEaGExdEJlRURTUmxZeDlPekRBSmk2cnJHa1luQ1ZsUXRJZnFBVnl4VC00R2V5YTM4dzlNeThPZERLejI1YnBCX2FwaX"
+      }
+    ],
+    "NFLX": [
+      {
+        "title": "Everything that's gone wrong for Netflix this year",
+        "link": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Netflix stock lost more than 30% in 2026 as hits, talent, and viewers headed for the exits."
+      },
+      {
+        "title": "Is Netflix Stock Cheap Right Now?",
+        "link": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Netflix has tumbled more than 50% from its June 2025 peak, pushing shares below 20 times forward earnings for the first time ever. Here is why Wall Street's gloom may have opened a rare buying window."
+      },
+      {
+        "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+        "link": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Netflix already has a plan for fans who don\u2019t subscribe. Lawmakers want something far more valuable."
+      },
+      {
+        "title": "What Can Make Netflix Stock A Buy?",
+        "link": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&amp;P 500 gained about 9%, both counting dividends"
+      },
+      {
+        "title": "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
+        "link": "https://247wallst.com/investing/2026/12/24/netflix-has-a-new-monetization-opportunity-that-could-reshape-its-long-term-valuation/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Netflix shares have fallen hard this year, yet one overlooked revenue engine is quietly gaining speed while the market prices the company like a slow-growth subscription business. Can it justify a big"
+      }
+    ],
+    "SOFI": [
+      {
+        "title": "Why It\u2019s Time to Buy the Pullback in SoFi Stock",
+        "link": "https://www.barchart.com/story/news/9426186/why-its-time-to-buy-the-pullback-in-sofi-stock?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The significant correction in SoFi stock has brought the stock below its historical valuation levels, offering an attractive entry point."
+      },
+      {
+        "title": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-sofi-stock-may-look-141046972.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "SoFi Technologies has had a rough patch this year, with the share price falling 52.7% year to date, which puts a spotlight on whether the capital it deploys is really pulling its weight. The question "
+      },
+      {
+        "title": "Wall Street Analysts See a 55.62% Upside in SoFi Technologies (SOFI): Can the Stock Really Move This High?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-55-135502723.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "The mean of analysts' price targets for SoFi Technologies (SOFI) points to a 55.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement amon"
+      },
+      {
+        "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop",
+        "link": "https://www.fool.com/investing/2026/12/23/usd1000-invested-sofi-stock-at-2022-low-worth-about-usd3000-even-after-drop/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "The market\u2019s biggest and best opportunities often require you to tolerate an unnerving degree of volatility."
+      },
+      {
+        "title": "PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend?",
+        "link": "https://www.fool.com/coverage/charts/2026/12/22/paypal-vs-sofi-technologies-which-financial-services-provider-enjoys-the-superior-revenue-trend/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "SoFi Technologies' revenue peaked in the quarter ended Sept. 30, 2026, while PayPal's revenue rose in four of seven sequential quarters over the same period."
+      },
+      {
+        "title": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDExNi1PbmN5ZVd4YnRWQTJZYTBKZGgzLU9RLU91eFFNZjZRZWNzYVFpQVRYOFNCUm53U3MxSGlNazR2ejNsNm1HUXF2MENKX0Z5eGViUmhNX1J1dUp2a3NHd3dmWnNyWDRLV3A2MEtSVi1uVFBMQm9uUzBoRnc1TDNEcGVDcFJXTThCelpNR2hmaU0?oc=5",
         "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxORWVUcG1xQ1RGNDRzdkMwb0JGUUtGLWZhemw5NkVpQUVFUmdwbzVScXB2RGhGVTcxVmtlVnZHYnJ5NGRVOWRzajNTOUhJMmJCOXdQeDduOXhrUlFPaWNlZTlXbjZMUExRV3VpclpoaH"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDExNi1PbmN5ZVd4YnRWQTJZYTBKZGgzLU9RLU91eFFNZjZRZWNzYVFpQVRYOFNCUm53U3MxSGlNazR2ejNsNm1HUXF2MENKX0Z5eGViUmhNX1J1dUp2a3NHd3dmWnNyWDRLV3A2ME"
+      },
+      {
+        "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEM3TUphV2hkTDg2akxWWmlwME1RX0I1ZFNYLV9MczFOZ0pPWXJqSUVkQmlyMXY3V0FSUkdQRUxlUl9lVnd3cTZ2QVVBTlBTTXZmejBpV0pSWDIxaXdIYmJkQmM2TklXOTBtOGJZRlc4V1NnRXh3VDFHWDB2OU9qQ0c5ZEZabTBOYkxvcFk1TTd3VFc4RUhiZUkyZkxsM0JxNjNrdzBZQXBFeVIxemRYOEFkZkxnTzhRLWc?oc=5",
+        "source": "Google News",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEM3TUphV2hkTDg2akxWWmlwME1RX0I1ZFNYLV9MczFOZ0pPWXJqSUVkQmlyMXY3V0FSUkdQRUxlUl9lVnd3cTZ2QVVBTlBTTXZmejBpV0pSWDIxaXdIYmJkQmM2TklXOTBtOGJZRl"
+      },
+      {
+        "title": "What's Going On With SoFi Stock Monday? - Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXVWOUVUeGxOTVFBSER1SVJhUjFvZmpzaEYtN0U0YURZdl9sNHl3RmJqakhnUHRXb1ZOR2xBQ0NTYlY4MVB0dWlUaFExS2xQTEZTbzVuNTFTUzRkVUQ4ZzljQnBJSjZtWEFUR1kwX1UzajRISkRrLWlRTjMwem9qb282Q1JSTjZQWVZoVjVkOUNoVjFMSWVXQXpjWENad2dZcnc?oc=5",
+        "source": "Google News",
+        "published": "Mon, 21 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXVWOUVUeGxOTVFBSER1SVJhUjFvZmpzaEYtN0U0YURZdl9sNHl3RmJqakhnUHRXb1ZOR2xBQ0NTYlY4MVB0dWlUaFExS2xQTEZTbzVuNTFTUzRkVUQ4ZzljQnBJSjZtWEFUR1kwX1"
+      },
+      {
+        "title": "Why It\u2019s Time to Buy the Pullback in SoFi Stock - Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWk1ZE5rajFvbmhTQUF6VTVjS09mY0otdTdXcGpYLVdIVUlVNWFuNHZ5NFB6SVlleE1Pa0dPcFhjcDFXZlpJcEdqODJmRzVaWC1YaGcxNWZKR2YzbTkxdkVCbjU3a05YOWtoSko0cHVxWDREQlRja1RIUVRxTFVncnkzYTh0Z0FtYkRNZFFUdF9CSVN4?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWk1ZE5rajFvbmhTQUF6VTVjS09mY0otdTdXcGpYLVdIVUlVNWFuNHZ5NFB6SVlleE1Pa0dPcFhjcDFXZlpJcEdqODJmRzVaWC1YaGcxNWZKR2YzbTkxdkVCbjU3a05YOWtoSko0cH"
       }
     ],
     "2884.TW": [
@@ -704,11 +696,18 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zLWtjTTBYNEUzMm9JZTJxOC1CRUVscTduVjVvcjFTVTY4bUs0UWJfVVdGSWJ1MmVNcXJJWFkxQjVQS3dfUmUyWGZ2UnJIWFpUU2pnN0lR?oc=5\" target=\"_blank\">E.SUN Finan"
       },
       {
-        "title": "E.SUN FINANCIAL HOLDING COMPANY,LTD. | 2884.TW Stock Price & Real-time Quotes - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vWkZSMDVHT2lscXctNGRiMkk0OGU0NllvM0hpeEpqWVhhMk0wUmhhcXFWMmw1akI1X0YwRkxXdlAxRzd4WFdqMnNZSGV5aEkt?oc=5",
+        "title": "Mercuries Life Becomes E.SUN Life as Taiwan's E.SUN Financial Eyes Return to Double-Digit Profit Growth in 2027 - BigGo ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVDdVTGxwZFJWNXA1dXViQWJJNlNoMng0RnpqOVVoUGlhSG5uV1k3Z3JJTGw0SEFhenRxUlBwZnRDUnIxX3JyV2N5QVBYOXVpa3JSaUExMnozbVRkY2hKeXlfSXlKTE5oRFBzSEZoZ3VfWmhzQmc?oc=5",
         "source": "Google News",
-        "published": "Sat, 17 Jan 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vWkZSMDVHT2lscXctNGRiMkk0OGU0NllvM0hpeEpqWVhhMk0wUmhhcXFWMmw1akI1X0YwRkxXdlAxRzd4WFdqMnNZSGV5aEkt?oc=5\" target=\"_blank\">E.SUN FINANCIAL HOL"
+        "published": "Tue, 01 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVDdVTGxwZFJWNXA1dXViQWJJNlNoMng0RnpqOVVoUGlhSG5uV1k3Z3JJTGw0SEFhenRxUlBwZnRDUnIxX3JyV2N5QVBYOXVpa3JSaUExMnozbVRkY2hKeXlfSXlKTE5oRFBzSEZoZ3"
+      },
+      {
+        "title": "KGI Taiwan TOP 50 ETF (009816.TW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DdkpzcFZRbUVDSzc0Q19HWFh2NFZjWmMwMXNxUGp1a0o5cVZBdW02QWUyWmpoNUNhS0JaSVJkWFJrLTlTQTFXNWprWlR6NGRUdEFoajhqRVo?oc=5",
+        "source": "Google News",
+        "published": "Wed, 25 Mar 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DdkpzcFZRbUVDSzc0Q19HWFh2NFZjWmMwMXNxUGp1a0o5cVZBdW02QWUyWmpoNUNhS0JaSVJkWFJrLTlTQTFXNWprWlR6NGRUdEFoajhqRVo?oc=5\" target=\"_blank\">KGI Taiw"
       },
       {
         "title": "Taiwan Stocks Swing Wildly by 963 Points; TAIEX Fails to Hold 47,000 Ahead of TSMC Earnings Call - BigGo Finance",
@@ -716,211 +715,341 @@
         "source": "Google News",
         "published": "Mon, 06 Jul 2026",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBjQjVpQXcxZmFKVE90TUZGdHpEbVNSM3ZlUGF4dkhFRFhndHNES1hlZGhRVzlFYUJmU19YQ3BCOUVoTmZYWExKNlh5X1RValZIUTlxcVpmRTByQU9GbjZOZ0JVbk8ycnRwRVJXWDBNMV"
-      },
-      {
-        "title": "Mega Financial Holding Co., Ltd. (2886.TW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZE44NWdkOFgwY2g5LU0yQVJGRWp1eVMxSkhDNHhQRW40VHhONG5BLXQ0YjNpRU03aV9WLU9XaFlITlltTG5nN1RQOUVSQ0RzTzJja2x3?oc=5",
-        "source": "Google News",
-        "published": "Wed, 21 Feb 2018",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZE44NWdkOFgwY2g5LU0yQVJGRWp1eVMxSkhDNHhQRW40VHhONG5BLXQ0YjNpRU03aV9WLU9XaFlITlltTG5nN1RQOUVSQ0RzTzJja2x3?oc=5\" target=\"_blank\">Mega Financ"
       }
     ],
-    "NFLX": [
+    "RKLB": [
       {
-        "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
-        "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html?.tsrc=rss",
+        "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
+        "link": "https://www.trefis.com/stock/lmt/articles/638318/own-rocket-lab-it-doesn-t-trade-like-lockheed/2026-12-24?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "So far, Rocket Lab stock has not gained from SpaceX coming to market. Since SpaceX's first close on June 12, Rocket Lab has lost about 44% while SpaceX has slipped about 4%. Rocket Lab doesn't trade a"
       },
       {
-        "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
-        "link": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html?.tsrc=rss",
+        "title": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75?",
+        "link": "https://www.tikr.com/blog/rocket-lab-is-down-26-in-a-year-what-will-it-take-to-get-rklb-stock-back-to-75?ref=yahoofinance&tlnk=yf-261224-wc5wg9pj&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Netflix looks to replicate the merchandising success of Disney."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysRocket Lab is down 26% in a year. Over that time it sold stock to buy Iridium, delayed Neutron to 2027 and fell with AST SpaceMobile in November\u2019s space selloffs."
       },
       {
-        "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
-        "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/?.tsrc=rss",
+        "title": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two t",
+        "link": "https://www.fool.com/investing/2026/12/24/rocket-labs-backlog-has-never-been-bigger-and-its-stock-is-down-more-than-60-heres-what-has-to-happen-for-the-two-to-meet/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Netflix has lost nearly a third of its value this year, yet a rebound is quietly taking shape. Ads, live sports, and record buybacks could rewrite the stock's story, but one big question hangs over th"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "A record backlog and a steep stock decline tell two very different stories about Rocket Lab. Here's what investors need to know."
       },
       {
-        "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/disney-vs-netflix-streaming-stock-133800309.html?.tsrc=rss",
+        "title": "SpaceX\u2019s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains \u2013 SPCX Edges Past VOYG As RKLB, RDW And LU",
+        "link": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "DIS gains an edge over NFLX with improving streaming profitability, diversified growth drivers, clearer earnings visibility and a lower valuation."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "SPCX was the only stock among the six with \u2018extremely bullish\u2019 retail sentiment, while VOYG recorded \u2018extremely high\u2019 message volume and LUNR remained the sole \u2018bearish\u2019 stock."
       },
       {
-        "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
-        "link": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/?.tsrc=rss",
+        "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-rocket-lab-211208088.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
-        "summary": "The streaming giant could grow earnings at an impressive rate next year (excluding a one-time gain in 2026) and still recoup only a fraction of this year's losses."
+        "summary": "Investing.com -- On the numbers fetched, Firefly Aerospace (FLY) looks cheaper. It trades at about 4.9x forward sales against roughly 29x for Rocket Lab (RKLB). The discount comes with real execution "
       },
       {
-        "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027. - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXRHOHl0NmlicF9YYVdmaEhtQk14MVNzZ2Jqa21Ud0FoNm9WbG01V0lyeGdWZmREYWV6UUFvMjR2dk9pa2F2TWN2YXpKZjlxZlNwXzJqTWpBWjl4SmN4Mm5RN001bFJpRl9OODRIdEhiVm03UGFXQlJNTUdxVHZVeWpSZEJQeEgtUXR4SUhPWHhQcXpjNl95OGNKcw?oc=5",
+        "title": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GcWprM28tUDNLeG41Y0JFV3JlcUk3SzJnUEpqYUhXUmo0TTRDNlREWEktb1YwZnpjaXVIT1p5WnpWaGEwTUNJckdJaWFSOVB6UkJiakFMLXR3WnYwNmdQOWd2TFppMkl2Q0ZUWW16Z0xFWWVoU016alFuOEhnOEE?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5GcWprM28tUDNLeG41Y0JFV3JlcUk3SzJnUEpqYUhXUmo0TTRDNlREWEktb1YwZnpjaXVIT1p5WnpWaGEwTUNJckdJaWFSOVB6UkJiakFMLXR3WnYwNmdQOWd2TFppMkl2Q0"
+      },
+      {
+        "title": "Rocket Lab Advances Space Refueling with a NASA Mission; RKLB Stock Rises - TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDAxT1RGSGJOSXh4NDNmUTRRdmpUeHRiN0xjSXl3dVNBY1lDeHJnYlRqaWlvOWpfQUl1QllCOGdxdml5a0RuNzRPVHFjX2FYWW5QWm11Z2Q4ZzJ0aVpOd0FROHc0cWc5UFBYWVZoeHFQOE83YkFJR3lwZDRuTTFOa1lCci1yNGRUT3hRaGpNSXEtMk1TRFNnN2F3c0FBOWlHWHZOZA?oc=5",
         "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXRHOHl0NmlicF9YYVdmaEhtQk14MVNzZ2Jqa21Ud0FoNm9WbG01V0lyeGdWZmREYWV6UUFvMjR2dk9pa2F2TWN2YXpKZjlxZlNwXzJqTWpBWjl4SmN4Mm5RN001bFJpRl9OODRIdE"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDAxT1RGSGJOSXh4NDNmUTRRdmpUeHRiN0xjSXl3dVNBY1lDeHJnYlRqaWlvOWpfQUl1QllCOGdxdml5a0RuNzRPVHFjX2FYWW5QWm11Z2Q4ZzJ0aVpOd0FROHc0cWc5UFBYWVZoeH"
       },
       {
-        "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027 - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmNFblhHdWVELXppWkZiZXhENlNkMjM5eW0yOXYyWVpjMThFcjVxSEZwREVLbzduYjZTSlhseDJnbVZmX1ZOeVd5MGFScC0zVXZHRVduWlBxaEF4czI2ZWxqdjhoQmY2UUpKcDRRdXFMM0pnYmYwSDc3YjkzUHhPMWljMGNOZjktUFdZenEwSlZNUkRvWTN1TUhYWGN6anA4cEg3NFpnMU1Ca1VEbmJiaUtn?oc=5",
+        "title": "Rocket Lab Corporation Common Stock (RKLB) Stock Price and Data - Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZWmJ1NEc4N0ZvUnZpTmpSUm1tV0ZBZFBpSDJrODRmektBLU9hMURjU2tDSjQ1WW9XYWpoSk1HZUxvckhURWtmS1BRb0FmZ1ZQM0cwUWMyUkxwRUZmLTdkRzVxd3dqMFNI?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmNFblhHdWVELXppWkZiZXhENlNkMjM5eW0yOXYyWVpjMThFcjVxSEZwREVLbzduYjZTSlhseDJnbVZmX1ZOeVd5MGFScC0zVXZHRVduWlBxaEF4czI2ZWxqdjhoQmY2UUpKcDRRdX"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZWmJ1NEc4N0ZvUnZpTmpSUm1tV0ZBZFBpSDJrODRmektBLU9hMURjU2tDSjQ1WW9XYWpoSk1HZUxvckhURWtmS1BRb0FmZ1ZQM0cwUWMyUkxwRUZmLTdkRzVxd3dqMFNI?oc=5\" tar"
       },
       {
-        "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21. - The Motley Fo",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVU9lRHcxYkR0akZDUTVzTDNUR0NNRm1MTUdHU3ROMWR4d2R4a1lGbjlSS2x6c1hDNm9neVZXcVRpdFA2M2FKQTNSYTJYOTBEZTVnTmJfYTg0UlMyLTlkQnhrMUxxR3VteUNpNXFxQ0ZVYXdjOW12Z1dCbmtwYUdzV2t1eUpZTUVHNUYyZEpCUl9yVE9kZi0tdUZqTTdxam1zYmtxWC1DQjdvZDlFdnlRdGJuMDdEZ3BYS0laQ29SYWtMWVEyTTc5SHBmc19tbFRYUjN2eEJycl9OeEZp?oc=5",
-        "source": "Google News",
-        "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVU9lRHcxYkR0akZDUTVzTDNUR0NNRm1MTUdHU3ROMWR4d2R4a1lGbjlSS2x6c1hDNm9neVZXcVRpdFA2M2FKQTNSYTJYOTBEZTVnTmJfYTg0UlMyLTlkQnhrMUxxR3VteUNpNXFxQ0"
-      },
-      {
-        "title": "Netflix stock looks cheap, but there's a catch - Yahoo Finance Singapore",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1c2SUdLbDluOHdVNm5RSzNXU0NRdHFBZzd4b2hWOV9PQ3dsQ2VtaUZtOGNHcFkwa2h1ZkdKVGNIN1puYlFXSFhrOVYtdEM2ZXFISlBNU1puNGhFdEctRVhqdnEyS3ZzVXBJXzlURWlNSDRJdGVDOWxvWEpzNDEtNVNlU25WM0hj?oc=5",
+        "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70? - ",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3A2SU5TTjBOT0p3alV5Y2V6Rkp0UnhXNldIWThXdV8xM0o3b2drbFpjdng1MUFueGJtbzVKMXRGSXpTVGdoMUVsbkFuTF80MEFKaXcwOUxWQThpRzVveHhCbUJ5TmV5RDR3d01LYk14RHRQNGduQzZFeGxmQ1JEWnFsdU1ZVg?oc=5",
         "source": "Google News",
         "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1c2SUdLbDluOHdVNm5RSzNXU0NRdHFBZzd4b2hWOV9PQ3dsQ2VtaUZtOGNHcFkwa2h1ZkdKVGNIN1puYlFXSFhrOVYtdEM2ZXFISlBNU1puNGhFdEctRVhqdnEyS3ZzVXBJXzlURW"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3"
       }
     ],
-    "LULU": [
+    "ATOM": [
       {
-        "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/why-lululemon-athletica-lulu-getting-221047259.html?.tsrc=rss",
+        "title": "Atomera: 3 Key Takeaways for Long-Term Investors",
+        "link": "https://www.fool.com/earnings/takeaways/2026/12/05/atomera-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "lululemon athletica (LULU) has just been added to both the Russell 2500 Index and the Russell 2500 Value Benchmark, spotlighting a stock that has had a difficult year and is now under closer instituti"
+        "published": "Sat, 05 Dec 2026",
+        "summary": "Memory engagements now span DRAM and NAND flash, broadening the range of potential applications."
       },
       {
-        "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins i",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/23/coca-cola-vs-lululemon-athletica-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "Atomera to Participate in the 17th Annual Craig-Hallum Alpha Select Conference",
+        "link": "https://finance.yahoo.com/technology/articles/atomera-participate-17th-annual-craig-113000819.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Coca-Cola's resilient business and Lululemon's ongoing turnaround present investors with two very different opportunities as 2027 approaches."
+        "published": "Mon, 16 Nov 2026",
+        "summary": "Atomera Incorporated (NASDAQ: ATOM), a semiconductor materials and technology licensing company, today announced that it will participate in the 17th Annual Craig-Hallum Alpha Select Conference on Tue"
       },
       {
-        "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
-        "link": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+        "title": "Atomera Inc (ATOM) Q3 2026 Earnings Call Highlights: Zero Revenue, Wider Loss, but Expanding ...",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/atomera-inc-atom-q3-2026-110539500.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Lululemon and Nike both got crushed in 2026, but one stock stands out as the better buy for 2027."
+        "published": "Wed, 04 Nov 2026",
+        "summary": "Atomera Inc (ATOM) posted no Q3 2026 revenue and a $6 million GAAP net loss, while advancing gate-all-around engagements, extending MST into DRAM and NAND, and signing a GaN-on-silicon JDA with IQE."
       },
       {
-        "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since ",
-        "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-these-retail-consumer-and-fintech-stocks-while-separate-data-shows-best-holiday-sales-since-2022/cNdhvYmRaIW?.tsrc=rss",
+        "title": "Atomera (ATOM) Q3 2026 Earnings Call Transcript",
+        "link": "https://www.fool.com/earnings/call-transcripts/2026/10/30/atomera-atom-q3-2026-earnings-call-transcript/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "The \u2018Big Short\u2019 investor bought more of consumer firms Lululemon, Birkenstock, JD.com and fintech firm PayPal on Tuesday."
+        "published": "Fri, 30 Oct 2026",
+        "summary": "Zero Q3 revenue, but three gate-all-around developers now engaged."
       },
       {
-        "title": "Lululemon Stock Has Crashed More Than 50% in 2026. Is It a Buy?",
-        "link": "https://www.fool.com/investing/2026/12/22/lululemon-stock-has-lost-more-than-half-its-value-in-2026-is-it-a-buy/?.tsrc=rss",
+        "title": "Atomera Q3 Earnings Call Highlights",
+        "link": "https://www.marketbeat.com/instant-alerts/transcript-atomera-q3-earnings-call-highlights-2026-10-29/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "Lululemon is quitting footwear and cutting product styles as it shortens its design cycle to 70 weeks."
+        "published": "Thu, 29 Oct 2026",
+        "summary": "Atomera (NASDAQ:ATOM) reported no revenue for the third quarter of 2026, while management highlighted progress across its Gate-All-Around logic, memory, power, RF and gallium nitride-on-silicon initia"
       },
       {
-        "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVhkODA0UGRucV92ZFhUemlpUmlOajg0ck5sczhoZl9aa0V3QVhPR0Q4MTIzSmRzYzdDT09QS1lkVHMzaWhpQkJibWZNdFNvX3NEamd3Qmo3ZEVsREZkQTJjS29lVHVSanRXY1R2TjU3WVExemg4MFJ3ZmNaeHJaVkgwc1JET2dLUEFzWUFNY0tPWmlndUIxdkwySVFFcmFGZzFZ?oc=5",
+        "title": "ATOM Jan 2027 15.000 put (ATOM270115P00015000) stock price, news, quote and history - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OLW1QVktyV3lxWndXQWFPYjktYmtEaFcxeHJUVUhBWkVrU3ltZnpXMEVtV3MtMDlzMTRjSGFhMVlpbVFGU0RvT0pZQ090Ny1UNnNCZ3lZaHBZZnE5UWNjNFFYZXdhZw?oc=5",
         "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVhkODA0UGRucV92ZFhUemlpUmlOajg0ck5sczhoZl9aa0V3QVhPR0Q4MTIzSmRzYzdDT09QS1lkVHMzaWhpQkJibWZNdFNvX3NEamd3Qmo3ZEVsREZkQTJjS29lVHVSanRXY1R2Tj"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OLW1QVktyV3lxWndXQWFPYjktYmtEaFcxeHJUVUhBWkVrU3ltZnpXMEVtV3MtMDlzMTRjSGFhMVlpbVFGU0RvT0pZQ090Ny1UNnNCZ3lZaHBZZnE5UWNjNFFYZXdhZw?oc=5\" targe"
       },
       {
-        "title": "LULU Stock Heads For Worst Year Since 2008: Lululemon Cuts Outlook, Plans Product Overhaul As CEO Admits Its Bestselling",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU5QVGZ3UXpDV0toZWRhQXpxeUI3S0hhR2luOE9ZelR1THZjRW40di1NU2RPcllNNVhXNjdfaFA2WFZuLUZaNE4wN09oVGQ2b0w0X2dZWjVRcUxJbDJRV3VMVTR0UU02VkZTSER1VUNhdVcxWmxqM2h4RThqWXRNeWpYX05jT2RxTkNYQ2xVcE4waGY0NHA3a1gzYjlmU0I4UDQxVlYzUjdEc2Z1UXdTdUw1eGZkQVMzUDhWYTFrUnFsQjZJTWtaNTJLdGxMNzJrR0hHVElMVXM1NExH?oc=5",
+        "title": "Warren Buffett Compared AI to the Atom Bomb. Here's How Berkshire Hathaway's Portfolio Is Positioned. - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUM0TnRVZlJVdjZsV1FBU1lCRlh6U293T01uXzVJbWM0VFZ3Rm1GSG43eDY2WTNzYVhRdTM2eWltY2cwUmRFNGliZE5UMVkzQ0RQVl82Uk1FYnJ1S2FYTThXLU9fdTktQWFWVFlaRE5qZTNtaTRrUkl4WFpwNDE0M0IzSVdfOUpEVjN2YmgxRHVfU1dIbDA5bWliam84MV8yNkRPQzhQTlVmWTRwX29HVDEwLVhRbklWR2plckVncWpPalNDQ3lPblZCMGhkN3FSUGFjX1VRSEstQQ?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLU5QVGZ3UXpDV0toZWRhQXpxeUI3S0hhR2luOE9ZelR1THZjRW40di1NU2RPcllNNVhXNjdfaFA2WFZuLUZaNE4wN09oVGQ2b0w0X2dZWjVRcUxJbDJRV3VMVTR0UU02VkZTSER1VU"
+        "published": "Sat, 19 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUM0TnRVZlJVdjZsV1FBU1lCRlh6U293T01uXzVJbWM0VFZ3Rm1GSG43eDY2WTNzYVhRdTM2eWltY2cwUmRFNGliZE5UMVkzQ0RQVl82Uk1FYnJ1S2FYTThXLU9fdTktQWFWVFlaRE"
       },
       {
-        "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NZVGdidzFNN3ZUMFFvS1hlSnZzWGVaQlh6VTEyUERzalpaVEJOeTM3TmRRcXFQQ1FQaG5sM2VKV2Rlem1RdVJKNEFtM3E3ZGdVRm9LTTRVSHBfckhicF9GYkRma3p0dndNcHdYQXNyZXpZUWVnc3BGWTlvZVdER1hPRGM3NFNrb3VrOGhJNFl2MzQ?oc=5",
+        "title": "Atomera Incorporated (ATOM) Stock Price, News & Analysis - StockTitan",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93TXliMGtVa3dEeS0xU2FqWUthUGxvU1l1QUEyZUFSM092R29NWkVPcHoteXQ5YmNmMnkwZVBLRFRBY0pOajVSR0c1c2Jfbi1YRTc0?oc=5",
         "source": "Google News",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NZVGdidzFNN3ZUMFFvS1hlSnZzWGVaQlh6VTEyUERzalpaVEJOeTM3TmRRcXFQQ1FQaG5sM2VKV2Rlem1RdVJKNEFtM3E3ZGdVRm9LTTRVSHBfckhicF9GYkRma3p0dndNcHdYQX"
+        "published": "Fri, 18 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE93TXliMGtVa3dEeS0xU2FqWUthUGxvU1l1QUEyZUFSM092R29NWkVPcHoteXQ5YmNmMnkwZVBLRFRBY0pOajVSR0c1c2Jfbi1YRTc0?oc=5\" target=\"_blank\">Atomera Incorpo"
       },
       {
-        "title": "Lululemon Athletica (LULU) Jumps 4.1%, GF Score 72/100 - GuruFocus",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjU3cVBVQ1JWbHpuazNKLWVqdk9ZeFdqa2hKbnhGTzB2QnZxRUlvZExTc29uWXpMUzE0bk5USWVneHdRUHgtZ3lHMlFwYm52aThGR21wMmJpTW1oaEFjR0E4OWRQQnFPbnRucUJ1X01VT2tmYWt0LVpzUG1MbktzT1BEQjVIbWprMnBoZmZVbkU?oc=5",
+        "title": "ATOM Apr 2027 5.000 put (ATOM270416P00005000) stock price, news, quote and history - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjN2ptQTRCc01JQlNsRUxWS2RpNnNnXy1sWFpFanRPdkFZenRJRjZFVFk1aXYtRnVDWlZ0XzFydFhGZUZ4Y2RHb3lFVUhPS3JHelFfcGtFR1VZcGFPYzlWdi13Q2luQQ?oc=5",
         "source": "Google News",
         "published": "Wed, 23 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjU3cVBVQ1JWbHpuazNKLWVqdk9ZeFdqa2hKbnhGTzB2QnZxRUlvZExTc29uWXpMUzE0bk5USWVneHdRUHgtZ3lHMlFwYm52aThGR21wMmJpTW1oaEFjR0E4OWRQQnFPbnRucUJ1X0"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjN2ptQTRCc01JQlNsRUxWS2RpNnNnXy1sWFpFanRPdkFZenRJRjZFVFk1aXYtRnVDWlZ0XzFydFhGZUZ4Y2RHb3lFVUhPS3JHelFfcGtFR1VZcGFPYzlWdi13Q2luQQ?oc=5\" targe"
       }
     ],
-    "CSCO": [
+    "META": [
       {
-        "title": "Jim Cramer Calls Cisco a Must-Own as Its AI Forecast Climbs to $9 Billion",
-        "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-calls-cisco-must-175147675.html?.tsrc=rss",
+        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+        "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Cisco shares rose 1.06% to $132.01 on Wednesday morning, adding to a 2026 gain of about 70%."
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter."
       },
       {
-        "title": "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. Take Profits, or Buy More?",
-        "link": "https://www.tikr.com/blog/arista-networks-soars-19-in-a-week-on-jabils-ai-outlook-and-nvidias-rebound-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6hr7m933&.tsrc=rss",
+        "title": "Worrying News For Meta Stock Fans",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysArista Networks rose 19% in the past week as Jabil\u2019s AI outlook and Nvidia\u2019s rebound lifted AI networking stocks, Cisco included. Arista had no news of its own, but its 2027 plan still ca"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "A Dutch court has dealt Meta a sharp blow by ordering smart glasses sales halted over covert filming risks"
       },
       {
-        "title": "Where Does Cisco Systems (CSCO) Value Sit As AI Demand Builds?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/where-does-cisco-systems-csco-150912247.html?.tsrc=rss",
+        "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Cisco Systems has been on a powerful run, and the question now is whether the recent share price puts too much weight or not enough on the cash it is expected to generate. With AI infrastructure spend"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "ClearBridge Investments, a global equity manager, recently published third-quarter 2026 commentary for its \u201cSelect Strategy\u201d. The letter can be downloaded here. The Strategy underperformed due to weak"
       },
       {
-        "title": "Cyber Weapons - Global Strategic Business Report 2026: Capitalize on a Market Doubling to US$23.8 Billion by 2032 with L",
-        "link": "https://finance.yahoo.com/technology/articles/cyber-weapons-global-strategic-business-145000076.html?.tsrc=rss",
+        "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Cyber Weapons - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global cyber weapons market was valued at US$"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the \u201cParnassus Growth Equity Fund.\u201d The letter can be downloaded here. The Fund (Investor Shar"
       },
       {
-        "title": "Global Pharma 4.0 Market Forecast to Reach US$44.5 Billion by 2032 | Amazon Web Services, IBM, Oracle, Cisco, and GE Hea",
-        "link": "https://finance.yahoo.com/healthcare/articles/global-pharma-4-0-market-143800449.html?.tsrc=rss",
+        "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+        "link": "https://finance.yahoo.com/technology/articles/meta-platforms-meta-shares-soared-161324539.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Pharma 4.0 - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Pharma 4.0 market was valued at US$12.3 b"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "John Hancock Investment Management\u2019s Q3 2026 investor letter for the \u201cJohn Hancock Fundamental Large Cap Core Fund\u201d highlights a 2.30% gain in the S&amp;P 500 Index, driven by strong corporate earning"
       },
       {
-        "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzNKNWVweGhjSjRsNVdpZmdSb3ZFMmoxbi1Vd2hFdF90cW5IZVY3R1cycTRqZFp1R2s2aUdtZlpJbWdJb2VaMnUyRVZiTVg4Mkd0aTE4T2Q4b3cybkNzSjFuZzV2dVhYb2RnTm1PeWtxVDhlNi1Pa18xQTJFNkxFSFVPZWdJb0NJZWJULW5qSGt4UkE?oc=5",
+        "title": "6 AI Stocks to Buy for 2027, According to Citi: Amazon, Alphabet, Meta, 3 Surprises - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjhEZ216bzV5RlV4SS1GSHVfUUJqekc4MFRhMmNjQUFFVGhLS0JWWEFhV1dYa3lXTC1LWDkyYWplZDhwMWo5ZWV4QWJyQ05iWHQ0YTJ4a1VFVF8xWkdJMEp3UThNOG51blF2UGxUdFZJckM3YmFoamptS3BpLVVlYnFieVFPN0FVYTBHZ3hyeGUwYWVIazBYLWRYdGgzaHZkaTAtQkZB?oc=5",
+        "source": "Google News",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjhEZ216bzV5RlV4SS1GSHVfUUJqekc4MFRhMmNjQUFFVGhLS0JWWEFhV1dYa3lXTC1LWDkyYWplZDhwMWo5ZWV4QWJyQ05iWHQ0YTJ4a1VFVF8xWkdJMEp3UThNOG51blF2UGxUdF"
+      },
+      {
+        "title": "Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdW"
+      },
+      {
+        "title": "Price Prediction: Meta Stock Could Hit $1,000 on This Date - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZldTc3R5VXhqUTlVRDFBS1ZvdVNuTmZ4eFVKOF9SMERJOWZQeEJHbVNtS21udXlFZGpaR0pMdlpOOXR5N01hZnZENXhGZUpPekZVOGhBQk9hSE1LQUtHREo2TlRSaDhyNnUzMjBtX0RLNXRyYl9WZWR4YWdYQUtHa0pYS1luYVBiLTRERWJlX3dwbDV1ZTExTlBRaHJ2WUxR?oc=5",
+        "source": "Google News",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNZldTc3R5VXhqUTlVRDFBS1ZvdVNuTmZ4eFVKOF9SMERJOWZQeEJHbVNtS21udXlFZGpaR0pMdlpOOXR5N01hZnZENXhGZUpPekZVOGhBQk9hSE1LQUtHREo2TlRSaDhyNnUzMjBtX0"
+      },
+      {
+        "title": "Price Prediction: Meta Stock Could Hit $1,000 on This Date - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGRoVkY2T3htSWhsNXVNTVoxVk5COFFoeHc3RVBWemx0bDJiN2xiWXlnWENXODBnQzVSdFNGYzlDRDZ6Y19JOC0tc2tyakpOV1FpQVB6QTg0NktvR0U2VFdrLXlUUmNCeEVuODVnSHBZS0UwbmR1NlFqNjFBWUJVMW9HOGJQc3ZUSHVBcWpFMDBRR2tfSHNldFRGemUzZGc?oc=5",
+        "source": "Google News",
+        "published": "Wed, 23 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGRoVkY2T3htSWhsNXVNTVoxVk5COFFoeHc3RVBWemx0bDJiN2xiWXlnWENXODBnQzVSdFNGYzlDRDZ6Y19JOC0tc2tyakpOV1FpQVB6QTg0NktvR0U2VFdrLXlUUmNCeEVuODVnSH"
+      }
+    ],
+    "CMCSA": [
+      {
+        "title": "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
+        "link": "https://247wallst.com/investing/2026/12/24/disney-just-raised-its-dividend-33-but-comcast-still-offers-retirees-a-bigger-yield/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "One media giant is boosting its payout at a blistering pace while the other prepares to split itself in two. For income-hungry investors, the better dividend depends on whether you need the cash now o"
+      },
+      {
+        "title": "Comcast Corporation (CMCSA) Is a Trending Stock: Facts to Know Before Betting on It",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-corporation-cmcsa-trending-stock-130005155.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Zacks.com users have recently been watching Comcast (CMCSA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects."
+      },
+      {
+        "title": "Comcast (CMCSA) Opens Epic Universe As Theme Park Growth Draws Fresh Focus",
+        "link": "https://finance.yahoo.com/media-advertising/articles/comcast-cmcsa-opens-epic-universe-221016874.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "Comcast (NasdaqGS:CMCSA) has opened its new Epic Universe theme park in Orlando, expanding the Universal Parks & Resorts portfolio. The launch comes as a recent industry report highlights strong proje"
+      },
+      {
+        "title": "Comcast (CMCSA) Ascends While Market Falls: Some Facts to Note",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-ascends-while-market-215004606.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "In the closing of the recent trading day, Comcast (CMCSA) stood at $26.93, denoting a +2.67% move from the preceding trading day."
+      },
+      {
+        "title": "Comcast chairman to sell his Versant stake to Len Blavatnik",
+        "link": "https://finance.yahoo.com/video/comcast-chairman-to-sell-his-versant-stake-to-len-blavatnik-212033372.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "Comcast (CMCSA) chairman and co-CEO Brian Roberts will be selling his stake in Versant Media Group (VSNT) to Len Blavatnik's AI Media Investments. Yahoo Finance's Brooke DiPalma and Julie Hyman report"
+      },
+      {
+        "title": "Comcast Rally Could Be Cut Short as 2026 Winds Down - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1pKYXJWYWdRVTBBWTlkR0l2MTI1aWNNR2tpN1RtT0hESk5pQkUzVEZfNXVlZDR4eVZ3bDRudlBPMHN4UVU0cXBsSVJ5ZzI3aTh6LVNMMjlNemhjcnNnQUFIQzdBZzNsazdCOFlibjFVLTB3bUctb2oyT08tNm5GdlRlSmNJT3ZJemoxTzJrUVZQVG1qRWQ4QVZn?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzNKNWVweGhjSjRsNVdpZmdSb3ZFMmoxbi1Vd2hFdF90cW5IZVY3R1cycTRqZFp1R2s2aUdtZlpJbWdJb2VaMnUyRVZiTVg4Mkd0aTE4T2Q4b3cybkNzSjFuZzV2dVhYb2RnTm1PeW"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1pKYXJWYWdRVTBBWTlkR0l2MTI1aWNNR2tpN1RtT0hESk5pQkUzVEZfNXVlZDR4eVZ3bDRudlBPMHN4UVU0cXBsSVJ5ZzI3aTh6LVNMMjlNemhjcnNnQUFIQzdBZzNsazdCOFlibj"
       },
       {
-        "title": "Cisco: All The Right Connections, But At The Wrong Price - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFY0VDZsdVVJN1BNaHhTb2J2azhVWGNyV3IydWo5UGhaODQtZVd6R3R1QXBuVnFuU0txVkd1QnNxeHc5a1JncUctaC1rblFsX0VRUVpXTUEycHd5WmFiZTczeTMwSGZZU295RldNNDBXQ3FIQWlEekp0cW5OM2xIbzdCUlp4dmtHZF9Mb1hBSjZ0Sk9JUmdIaVdPYw?oc=5",
+        "title": "Why Should Comcast Stock Holders Watch This One Number? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWJlSnJRSWx2Y09tU1I0ZFNZb24yRGgwdlNiSkRxcWdaZ1FGTVpYUGV4WUJFUnc5TmhXYlVMcWhBWjBJRkdtZUhKWGVyTWMyVnp3aEV1bVVfQ1FhbFpodjVQUlZTYTV6RzBvdG1DQnBuUTlzWEpUX2w1MU9MZ285LXJuaVlxbHFHLW56Vkk0TmJTeHpUNl9MQnEzWXJSb0Z1NE9SaHNseDRObFdEOVRBVW5wZmdvRGs?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFY0VDZsdVVJN1BNaHhTb2J2azhVWGNyV3IydWo5UGhaODQtZVd6R3R1QXBuVnFuU0txVkd1QnNxeHc5a1JncUctaC1rblFsX0VRUVpXTUEycHd5WmFiZTczeTMwSGZZU295RldNND"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxObWJlSnJRSWx2Y09tU1I0ZFNZb24yRGgwdlNiSkRxcWdaZ1FGTVpYUGV4WUJFUnc5TmhXYlVMcWhBWjBJRkdtZUhKWGVyTWMyVnp3aEV1bVVfQ1FhbFpodjVQUlZTYTV6RzBvdG1DQn"
       },
       {
-        "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUxMUnFZWDU2d2lETFFpQldpZkozSjUwak5YbUhjdmE4TlJWLVlMa2owMXhzRnE3dE5icHdpd0NMYkd2SkNJMEJNeUdTaDhfUHVVdTc0MkhWUnI3WmFJdjJFWTdORmp2YmpzdTktbWdVd0otaWhpT0l5OHpyU0RqdDRXWFhtY3FiYjl5eVQ2bHR0dUxhYWVySjdCa0xOVjVKMV82NHEtSjUtVG9NYlN0MmRqRQ?oc=5",
+        "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVZNdTE4aUd1dnY2MGdncHRpMnVqUUlnelJBWEphMVVSdW96TFBDRVhkRlpxdzdxYmFPYll4VmNJN0RFc2dtb1l6VUpXdHpkZFNsNVRJM204MDRac3JsZU0xXzZiMWQ2SFhUdldBMzdVUnM5aGloanFnRTNSbm0zVlR4WDdDY0JZcUVndVA4RnFIbDlZRmEtRHZ2NmtpcU5FekNObG1qbHZHN3lzdUt6SWtSdE5QSGs?oc=5",
         "source": "Google News",
-        "published": "Sun, 20 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUxMUnFZWDU2d2lETFFpQldpZkozSjUwak5YbUhjdmE4TlJWLVlMa2owMXhzRnE3dE5icHdpd0NMYkd2SkNJMEJNeUdTaDhfUHVVdTc0MkhWUnI3WmFJdjJFWTdORmp2YmpzdTktbW"
+        "published": "Mon, 07 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVZNdTE4aUd1dnY2MGdncHRpMnVqUUlnelJBWEphMVVSdW96TFBDRVhkRlpxdzdxYmFPYll4VmNJN0RFc2dtb1l6VUpXdHpkZFNsNVRJM204MDRac3JsZU0xXzZiMWQ2SFhUdldBMz"
       },
       {
-        "title": "Cisco Systems (CSCO) Files Shelf Registration, Is The Stock Still Cheap? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDJ0X3pCcnBlY0pkVWo1TkhpWFR6bnk2QnhyM1hPa1BFeEJTQ2YwaDVyZDZqd1o1YnhYTktuN09uVEhENHptcHNYRFRUQ0JCVWhkQzVUdGVvcHNXY0M3YW5FcEdFQWM0eDlTVTRFczFDVXZUM0dYbU4wN3JFalJrLVNnMVpaR3VCZjZQTEhVRjBuUi1KdGVuemhRSQ?oc=5",
+        "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2ZDVkZhVTNiZWpHWG5qTTR2ZDlRX2RHdmtMdVhickpOb01yem9Wc0hTNHgyb3RUdGdIbnNSWnR6aUlJWXg5WHBld1B3VTcwNmV0VHNSUnZ5eF9nUEhMWnR2d2lzMnRyYkRyeUpLVVM1Q1R6MG9ZY2dpZ1ZQWEtPbXVPZVVTUFllUXFrWVJRQdIBlAFBVV95cUxNOEFoTzJiZkJiYThNeDJycGxZcVYxTXBTeExYQzlQaHpjZWZSZ010X3ZGX0VvVDJZTzRhMncxZUJLWEJ0WTNKWTlnQjVCQWgxcjU2YnBTUWR1NTFTdWMzU09GWVJxTks5cmJ2OGNzS0lOTFRrOFZhOENjdllnZ1loWFRHOU1xeFJhNjNBcUd1MU1LaHVS?oc=5",
+        "source": "Google News",
+        "published": "Tue, 22 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2ZDVkZhVTNiZWpHWG5qTTR2ZDlRX2RHdmtMdVhickpOb01yem9Wc0hTNHgyb3RUdGdIbnNSWnR6aUlJWXg5WHBld1B3VTcwNmV0VHNSUnZ5eF9nUEhMWnR2d2lzMnRyYkRyeUpLVV"
+      }
+    ],
+    "VZ": [
+      {
+        "title": "A 67-Year-Old With $350,000 in T. Rowe Price, Verizon and Realty Income Collects $1,596 a Month in Dividends. How Safe I",
+        "link": "https://www.tikr.com/blog/a-67-year-old-with-350000-in-t-rowe-price-verizon-and-realty-income-collects-1630-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261224-68h7j8qx&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysA hypothetical 67-year-old who splits $350,000 evenly across T. Rowe Price, Verizon and Realty Income collects about $19,200 a year in dividends, a 5."
+      },
+      {
+        "title": "Is It Too Late To Buy Verizon Stock?",
+        "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Verizon Communications has had a very good year, and owners may wonder whether it is too late to buy more. The stock closed at $50.86, just under its highest close of the past year. Nobody knows where"
+      },
+      {
+        "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sig",
+        "link": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec."
+      },
+      {
+        "title": "5 \u201cForever Income\u201d Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter",
+        "link": "https://247wallst.com/investing/2026/12/24/5-forever-income-dividend-stocks-yielding-over-4-that-keep-paying-retirees-every-quarter/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Telecom, tobacco, pipelines, pharma and insurance all promise a quarterly check, but only some of them back it with real cash. One payout leans on cost cuts landing before a patent cliff hits. Which o"
+      },
+      {
+        "title": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year",
+        "link": "https://247wallst.com/investing/2026/12/24/5-dividend-stocks-yielding-over-5-that-roth-ira-investors-can-count-on-next-year/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "The same five high-yield stocks can leave you with very different paychecks depending on which account holds them. One tax quirk quietly drains thousands every year, and one of these picks carries a h"
+      },
+      {
+        "title": "Is It Too Late To Buy Verizon Stock? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0FTRTQyTEl6V0FhV212a2R2R2F1SzFRcWQtaXE2UVF5MjZZOHN2NzE5ZTVYZXl2Ri1CZEZ6QzFQU3VWVjlBdzJxMVlCY2NLaDFZcmNvVXEwVXR5WjVEaWo1eEZxNVYtMGJ5ZWVrNW5iSm82TjNiRFJ1MUZKSk04VUZaR0V2X2dNakpCNHdocw?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0FTRTQyTEl6V0FhV212a2R2R2F1SzFRcWQtaXE2UVF5MjZZOHN2NzE5ZTVYZXl2Ri1CZEZ6QzFQU3VWVjlBdzJxMVlCY2NLaDFZcmNvVXEwVXR5WjVEaWo1eEZxNVYtMGJ5ZWVrNW"
+      },
+      {
+        "title": "Verizon Has Rarely Had a Year This Good. History Says What Its Stock Tends to Do Next. - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdTRMd2hXQWxiWWU5OFFxZkpraVpyOEx2OGhUY3RjV1I0SGVIbUhzWm5yTVotT21DM0xSdE5vQXNCWTRzQkxfeTR3eFpjUkRfZlhkWGY5bHV5YWhnVjY5OWNnR3pWeFhhenpwN2lsOWs4OU51RzhaOWxFenNSc0ZlVXhfNDNFZHByWWk5cUYtcDNzZVpmVmhWd3FhdUN4cng0N2k0dmhOVHFKVGp5SUgtM0RoazdTUUt3T2FURzhCbVZJTlBkOUE?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQdTRMd2hXQWxiWWU5OFFxZkpraVpyOEx2OGhUY3RjV1I0SGVIbUhzWm5yTVotT21DM0xSdE5vQXNCWTRzQkxfeTR3eFpjUkRfZlhkWGY5bHV5YWhnVjY5OWNnR3pWeFhhenpwN2lsOW"
+      },
+      {
+        "title": "Verizon Connects Investors To A Hearty Yield; Shares In Buy Zone - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEhrOWlJWHBhOUVTejU3NWM0VWQ4NWJyU2psTEl3eUNZUENkSDR6V1c0T2I0djE4MU5yUUVPU2VnMTdkRldJaWdSUlhFNU5LWjd4QWpjSTlOaXRPcHJxQUxJQ0gwZHc3UnVNU0Y4TndkNVEwQzBMNzM4MmVnMjZKQW9Rdkd2ZUY0R1JIQlBLbDhtaS1qWkhDdUZvM3hzc0NoWFM4SVBldERINC0xcTlIUDdIWDY1MHAtQzZtRA?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEhrOWlJWHBhOUVTejU3NWM0VWQ4NWJyU2psTEl3eUNZUENkSDR6V1c0T2I0djE4MU5yUUVPU2VnMTdkRldJaWdSUlhFNU5LWjd4QWpjSTlOaXRPcHJxQUxJQ0gwZHc3UnVNU0Y4Tn"
+      },
+      {
+        "title": "Is Verizon Stock Ready For $8 Billion More Debt? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHVnbGNjMldvTjdoLTdaRmI5NlcyclNhUnRIVlZnZk9UX3FmNGRNSmNnMV9KYU94SjVKX09RamxsajIzb3pjLVNNMkhyTjl1eWxkc2RQUVhMMThxU2twbi1sVGtoMW82RXViZGxaTlZKalhuNm1fakdfWlZCRGhjYzlXamNLVUZ2aWRZcEFIa0Z0Nmk5WkN5MHVxbzR2dTBHeGxwaE14WDI?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDJ0X3pCcnBlY0pkVWo1TkhpWFR6bnk2QnhyM1hPa1BFeEJTQ2YwaDVyZDZqd1o1YnhYTktuN09uVEhENHptcHNYRFRUQ0JCVWhkQzVUdGVvcHNXY0M3YW5FcEdFQWM0eDlTVTRFcz"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHVnbGNjMldvTjdoLTdaRmI5NlcyclNhUnRIVlZnZk9UX3FmNGRNSmNnMV9KYU94SjVKX09RamxsajIzb3pjLVNNMkhyTjl1eWxkc2RQUVhMMThxU2twbi1sVGtoMW82RXViZGxaTl"
       }
     ],
     "CCI": [
+      {
+        "title": "Crown Castle Just Gained 11% in a Month. What Will It Take to Hit $95?",
+        "link": "https://www.tikr.com/blog/crown-castle-just-gained-11-in-a-month-what-will-it-take-to-hit-95?ref=yahoofinance&tlnk=yf-261224-9rc7cr97&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysCrown Castle stock is up 11% in the past month after Barclays raised its price target to $95 and the CEO said satellites aren\u2019t a threat to its towers. The business hasn\u2019t changed yet."
+      },
       {
         "title": "Crown Castle (CCI) Stock May Be A Bargain As Cash Flow Holds Up",
         "link": "https://finance.yahoo.com/markets/stocks/articles/crown-castle-cci-stock-may-031057479.html?.tsrc=rss",
@@ -950,13 +1079,6 @@
         "summary": "Crown Castle has outperformed the Data & Infrastructure Real Estate industry over the past year, and analysts are moderately optimistic about the stock\u2019s prospects."
       },
       {
-        "title": "4 High-Yield REITs Wall Street Is Quietly Buying for 2027",
-        "link": "https://247wallst.com/investing/2026/12/09/4-high-yield-reits-that-are-perfect-picks-for-2027-2/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 09 Dec 2026",
-        "summary": "One REIT has paid monthly for decades, another leases casinos on 39-year terms, and a third banks on aging Americans. Before you chase a yield into 2027, check the one number that shows whether the pa"
-      },
-      {
         "title": "Crown Castle (CCI) Stock May Be A Bargain As Cash Flow Holds Up - Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDFVTmNsZVI3T1VOX09YcXdnWkdiR3BPZEw4X2JZemlmMnBCWjVOek1VTjlBT1JoT2pQR2hUS0JWQTE2c0lRY0tmaWxva2NNVmFKNGxMd3EtTXc1cnB0M1pBZ3p1eUF2WVoxbzZ1NWFDTW05eTlnVVZON0FVOUpBMTNCLXRMdnpkLWx4S0FjdF9EQzgwdUE?oc=5",
         "source": "Google News",
@@ -964,11 +1086,11 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDFVTmNsZVI3T1VOX09YcXdnWkdiR3BPZEw4X2JZemlmMnBCWjVOek1VTjlBT1JoT2pQR2hUS0JWQTE2c0lRY0tmaWxva2NNVmFKNGxMd3EtTXc1cnB0M1pBZ3p1eUF2WVoxbzZ1NW"
       },
       {
-        "title": "Crown Castle Inc. Market Cap \u2013 NYSE:CCI - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vT2pGbHR5RHVubkw3aVEyaEZyTGYwSi05S2NzNi1JTkR1VUw3SW9vMkwzQlljeUd0al9DZjVUbV9kUjJnVjgwSDJ1Wlk3V2cxTTMtVEpDRklRcXpHbmFkUnVqTWNWNkZlYmpWZnNJdFRqWE9OQ2c?oc=5",
+        "title": "Cuchi Commercial and Industrial Developing Investment Joint Stock Company Market Cap \u2013 HOSE:CCI - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0SW9jczRMRy1rcEJHVmhaS0hTTzNSWU45em9UMnBXdlk4cDZ3ZFhVQU42MWFzTEk0UjlGX2xCQnE3QjJYNnJYOHFCRzlPeS1IbXZveHQ4ZmJPeGUyaUU3eUs5bXIzcXBCemtvMEs0eXBaUk96dHc?oc=5",
         "source": "Google News",
-        "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9vT2pGbHR5RHVubkw3aVEyaEZyTGYwSi05S2NzNi1JTkR1VUw3SW9vMkwzQlljeUd0al9DZjVUbV9kUjJnVjgwSDJ1Wlk3V2cxTTMtVEpDRklRcXpHbmFkUnVqTWNWNkZlYmpWZnNJdF"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA0SW9jczRMRy1rcEJHVmhaS0hTTzNSWU45em9UMnBXdlk4cDZ3ZFhVQU42MWFzTEk0UjlGX2xCQnE3QjJYNnJYOHFCRzlPeS1IbXZveHQ4ZmJPeGUyaUU3eUs5bXIzcXBCemtvMEs0eX"
       },
       {
         "title": "Crown Castle: The Next Spectrum Investment Cycle Could Change The Narrative (NYSE:CCI) - Seeking Alpha",
@@ -978,181 +1100,79 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVJqU3R3M05KTWVOdkFYOEJJemh5NzJzd2Vad0YyaXJZNHZ4VXFQWTdCa3dkcVN4bC0tOHhnYUJWWkhPQmJySnVMYlFXa1NINy1oS2VGNGJDb1dmRk1EZ0ZhS3g2YlVZUjhsX1lVTE"
       },
       {
-        "title": "Crown Castle Reports Third Quarter 2026 Results and Updates Outlook for Full Year 2026 - Crown Castle",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTkwdWt4QTNFeHRaM1EzdmIwNVc3RkNuM0ZHdEdRZW0tc29oSGxsUXBhanl5c1ZVTHFaemVTREFfcTBuVDFlUU43dTRHcjNUWV9tWk5JN0dJalF1bVI4SnFScXllbVNqR0dPWmZ0ZkxZUFBidTRKd0JBM1NVS0RZdmFydEJORDBtVlZENmYtZkRma3RVWFExLTQ4cDhGNTdvaXNfcE12T2lsaWV1ZzJ2ZFNNSV92dGh1NF94enpwaGF6N3FzOGc?oc=5",
+        "title": "Goodyear stock climbs while oversold CCI hints at limited downside pressure - Traders Union",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOS1mRV9TRlBwblU1RW0wZm55N1hLY3AtWVhzT1V3V09BMjlqTmVfT2d6SjgzclVrQUdJeUZDcWNJdGFhQjRzaDhnZ0p4bUpyMVJocldfY1ZfT21lODdQWnZ4UDlnTHd4WTNwWFVsaU5MXzgzTFJ1WjR5RDgzN2xkamJubHYxU2dZc2dXbUdmSF9kUQ?oc=5",
         "source": "Google News",
-        "published": "Wed, 21 Oct 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTkwdWt4QTNFeHRaM1EzdmIwNVc3RkNuM0ZHdEdRZW0tc29oSGxsUXBhanl5c1ZVTHFaemVTREFfcTBuVDFlUU43dTRHcjNUWV9tWk5JN0dJalF1bVI4SnFScXllbVNqR0dPWmZ0Zk"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNOS1mRV9TRlBwblU1RW0wZm55N1hLY3AtWVhzT1V3V09BMjlqTmVfT2d6SjgzclVrQUdJeUZDcWNJdGFhQjRzaDhnZ0p4bUpyMVJocldfY1ZfT21lODdQWnZ4UDlnTHd4WTNwWFVsaU"
       }
     ],
-    "OKE": [
+    "DIS": [
       {
-        "title": "ABM Industries or ONEOK: Only One Gets My Dividend Dollars for the Next 20 Years",
-        "link": "https://www.tikr.com/blog/abm-industries-or-oneok-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261223-rmjfhxr6&.tsrc=rss",
+        "title": "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets",
+        "link": "https://247wallst.com/investing/2026/12/24/disney-stock-hits-its-highest-since-2022-as-3-firms-raise-their-targets/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Three Buy-rated analysts just hiked their Disney targets, yet the Street average barely budges from the current price. Behind the rally sits a quarter padded by an extra week and a valuation reset tha"
+      },
+      {
+        "title": "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
+        "link": "https://247wallst.com/investing/2026/12/24/disney-just-raised-its-dividend-33-but-comcast-still-offers-retirees-a-bigger-yield/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "One media giant is boosting its payout at a blistering pace while the other prepares to split itself in two. For income-hungry investors, the better dividend depends on whether you need the cash now o"
+      },
+      {
+        "title": "Disney Is Up 20% in a Year. Needham Sees Another 19%",
+        "link": "https://www.tikr.com/blog/disney-stock-needham-price-target-160?ref=yahoofinance&tlnk=yf-261224-675r54hc&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Key TakeawaysNeedham kept its Buy rating on Disney (DIS:NYSE) and raised its target to $160 from $135, 19% above the last close, after the stock gained 20% in a year. Needham argues that AI can\u2019t repl"
+      },
+      {
+        "title": "What Is The Biggest Threat To DIS Stock?",
+        "link": "https://www.trefis.com/stock/dis/articles/638253/what-is-the-biggest-threat-to-dis-stock/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "Walt Disney is spending heavily on new park attractions and cruise ships, and its shares ended Wednesday, December 23, at their highest close of the past year. That makes it worth asking whether enoug"
+      },
+      {
+        "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+        "link": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysABM Industries raised its quarterly dividend 11% on Dec. 16, its 59th consecutive year of increases, while ONEOK yields 4."
+        "summary": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1."
       },
       {
-        "title": "A 67-Year-Old With $750,000 in ONEOK, UDR and Lincoln National Collects $2,898 a Month in Dividends. How Safe Is Each Ch",
-        "link": "https://www.tikr.com/blog/a-67-year-old-with-750000-in-oneok-udr-and-lincoln-national-collects-2920-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-m99mv55x&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Key TakeawaysA hypothetical $750,000 split evenly across ONEOK, UDR and Lincoln National pays about $34,800 a year in dividends at today\u2019s prices, or about $2,900 a month. ONEOK\u2019s distributable cash f"
-      },
-      {
-        "title": "How Many Shares of ONEOK or Williams Pay $1,000 a Month in Dividends?",
-        "link": "https://www.tikr.com/blog/how-many-shares-of-oneok-or-williams-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261219-qfpcp8qm&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Sat, 19 Dec 2026",
-        "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 2,804 shares of ONEOK, about $251,600, or 5,715 shares of Williams Companies, about $412,100. For a retiree who wants that check today"
-      },
-      {
-        "title": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
-        "link": "https://www.tikr.com/blog/oneok-is-down-11-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-5428mprv&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Fri, 18 Dec 2026",
-        "summary": "Key TakeawaysONEOK is down 11% from its early-September high. Its worst days came as crude slid, and Targa Resources and Kinder Morgan fell with it on Dec."
-      },
-      {
-        "title": "Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Pipeline Stocks",
-        "link": "https://247wallst.com/investing/2026/12/16/want-6600-in-passive-income-invest-100000-in-each-of-these-2-pipeline-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 16 Dec 2026",
-        "summary": "One of these two pipeline stocks pays most of the cash, while the other yields little today but just announced a dividend jump. Which one carries the income, and what hidden risk sits behind each payo"
-      },
-      {
-        "title": "ONEOK (OKE) Stock May Be 50% Undervalued On Its BBB+ Upgrade - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGY2YmlvbXRIejZqT1MyazJ1ZTlnX21HREQxbDFDZkhWTXd2dmJpRUFLMjM5Y0JNSnNYcUEzeWQyUHg5UWdyRXV4QUxyTGpEbTFOblVhekZaNk8zbDJVbDZsTHhSa0VMSTdud2ttZnBKaVdHc3ZmNHFpZG00cUUybGxGTUlpeW05WFlOcWhYZ3g?oc=5",
+        "title": "What Is The Biggest Threat To DIS Stock? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNE50QUJRVFZtMmZnM2Qya2p1ZnZHUW9XbENidk4xNGtHZnFjem9KR201VUplTGdJWGRwTzBic1ZwVGFMOGJoMFBfQktXWk5JZVN0WWRuWGstMlBrMjFZeFZKRTlhVE5jQWJkSnVFVjc3MW5aajR1YUpuTkRIUG1OQjlod19CeTdzcGxtMzNlUm94SzdRbXJRLVZvenNZU0d3?oc=5",
         "source": "Google News",
-        "published": "Tue, 01 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGY2YmlvbXRIejZqT1MyazJ1ZTlnX21HREQxbDFDZkhWTXd2dmJpRUFLMjM5Y0JNSnNYcUEzeWQyUHg5UWdyRXV4QUxyTGpEbTFOblVhekZaNk8zbDJVbDZsTHhSa0VMSTdud2ttZn"
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPNE50QUJRVFZtMmZnM2Qya2p1ZnZHUW9XbENidk4xNGtHZnFjem9KR201VUplTGdJWGRwTzBic1ZwVGFMOGJoMFBfQktXWk5JZVN0WWRuWGstMlBrMjFZeFZKRTlhVE5jQWJkSnVFVj"
       },
       {
-        "title": "Why Oneok Inc. (OKE) is a Top Momentum Stock for the Long-Term - Eastern Progress",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcTBOUDBWWVNscGtGSmZHMmV5VXE5RFZ6UzJ6UXFmTXFrM3VZQy1RNVFCWjVkaUg0SG9sT0hEclN5aE9tRVVZQnB5bjNGV2hZX2dvSURaMzR6c2t6UGlIejdpSzloQkd2Uk5WUTAxVWgyNjgyaWFFRGxyQkpFUHpnblFVSmF5YjVmQmwyai1IdlJ6WXlPZVZmakY2cUlNYUdaMXRLYjVtc3VObVFBMWJJd2ltb1picV9EZ3k2SDRlWHRJUlpIRTZBbVZuaVc2Wm8xLTdUelUtWTQ?oc=5",
+        "title": "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0h4dmthZ0tSUk9JUDk2TGxrZzVvMWx2dlM3Y2ZaMFNRcEJJcUlKQ2M4b1lwckt4b25KWDY4b2d3elV3dWc1QjVEcmg2eGIzdWNKSzhRLTU1bXlyMEp0MFVJZ3M0aU8taVFDN2RKQkhSQk5PZ1RmR0VzRFFHQjJjVlpvMFdyclgxMW1GZUtTaXBzd2R0c09kM2k0OUw?oc=5",
+        "source": "Google News",
+        "published": "Thu, 24 Dec 2026",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0h4dmthZ0tSUk9JUDk2TGxrZzVvMWx2dlM3Y2ZaMFNRcEJJcUlKQ2M4b1lwckt4b25KWDY4b2d3elV3dWc1QjVEcmg2eGIzdWNKSzhRLTU1bXlyMEp0MFVJZ3M0aU8taVFDN2RKQk"
+      },
+      {
+        "title": "Buy Disney (DIS) Stock for Higher Highs? - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1pBRmhYMldlQ3RyMnVFTURlREplOFVzTXVmRFdwUUZJM2hNOUl3c1RieDlNVzFWNnF5dk1lSThhTUhfV0NtU3RKbk5UTnZkczkteElqSzJwaUtPSl9STnowRUZrQ25fWG5Gb0VSM1YtR3lUWkduUXZsRmtHN01aLVRIdFU?oc=5",
         "source": "Google News",
         "published": "Mon, 21 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcTBOUDBWWVNscGtGSmZHMmV5VXE5RFZ6UzJ6UXFmTXFrM3VZQy1RNVFCWjVkaUg0SG9sT0hEclN5aE9tRVVZQnB5bjNGV2hZX2dvSURaMzR6c2t6UGlIejdpSzloQkd2Uk5WUTAxVW"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1pBRmhYMldlQ3RyMnVFTURlREplOFVzTXVmRFdwUUZJM2hNOUl3c1RieDlNVzFWNnF5dk1lSThhTUhfV0NtU3RKbk5UTnZkczkteElqSzJwaUtPSl9STnowRUZrQ25fWG5Gb0VSM1"
       },
       {
-        "title": "Oneok, Inc. (OKE) Stock Price and Data - Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1URnVFVmpnWWpxTEc3ang5N0tUcUVBUmdjQjJRMmw4NjVxUUdyM3FTX2NLUkprbU82N0FHMFBKR3ZrMHZDTGdlZU1iNGloNkFtNmtmbEJ1RndYNWlab1dTZVMteWhxbkE?oc=5",
-        "source": "Google News",
-        "published": "Tue, 08 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1URnVFVmpnWWpxTEc3ang5N0tUcUVBUmdjQjJRMmw4NjVxUUdyM3FTX2NLUkprbU82N0FHMFBKR3ZrMHZDTGdlZU1iNGloNkFtNmtmbEJ1RndYNWlab1dTZVMteWhxbkE?oc=5\" targ"
-      },
-      {
-        "title": "ONEOK, Inc. Market Cap \u2013 NYSE:OKE - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Hejh6MFlHSG9mU0hPSm5UTjhWQ01iNm9HUm5SenFEVjQzTkp2T29SS2d6WUoxcGdJOVVya0xpNmpUN2NYTHBESjBIMlA2d2pzcjByOEpNUGtDc25pVHBNRzVlQlplQWt5WnpZNlJDR3JQcnIzUFE?oc=5",
+        "title": "Disney Stock Price Brightens. This Trade Offers A Way Toward Discounted Shares. - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkxOWllXQ2JGbWZ4NWF6a3BKeEMwRHBjS2dIMHZKUzdrUW1hOVZMWkpUWEhOUy1FN0hRSnIyV1BUVkpaa2dwV2F0SEluWk12WGw2dnk2R2tOX2lHUExZckVmUXF1N1FnV2cyb1hPV2lNQXQtTGZTcmJOZE9lb2d6UWlxdDFDS0RUYTYxYUtRSnhTelBteDA5WTIyWVdMZDFL?oc=5",
         "source": "Google News",
         "published": "Tue, 22 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1Hejh6MFlHSG9mU0hPSm5UTjhWQ01iNm9HUm5SenFEVjQzTkp2T29SS2d6WUoxcGdJOVVya0xpNmpUN2NYTHBESjBIMlA2d2pzcjByOEpNUGtDc25pVHBNRzVlQlplQWt5WnpZNlJDR3"
-      }
-    ],
-    "AVGO": [
-      {
-        "title": "Which cheap chip stocks are winning out",
-        "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs. Today's panel includes Jessica Inskip, StockBrokers.com Director of "
-      },
-      {
-        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
-        "link": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "The investor noted that Broadcom \u201cis entering a revenue hypergrowth phase\u201d and that he owns both common stock and long-term equity anticipation securities (LEAP) \u201cin decent size, not yet a full positi"
-      },
-      {
-        "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
-        "link": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "Broadcom shares rose 1.67% to $395.45 on Wednesday morning after Erste Group said the company is growing faster than rivals and trades below the sector's average valuation."
-      },
-      {
-        "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
-        "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "The latest signs from Wall Street suggest Broadcom\u2019s next chapter could look different from its last."
-      },
-      {
-        "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-        "link": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Wed, 23 Dec 2026",
-        "summary": "All three of these chipmakers are great buys, but one stock stands out."
-      }
-    ],
-    "AMT": [
-      {
-        "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
-        "link": "https://247wallst.com/investing/2026/12/15/how-a-roth-ira-could-protect-thousands-in-annual-dividends-from-these-2-tower-reits/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Tue, 15 Dec 2026",
-        "summary": "Two cell tower REITs pay out generous cash every year, yet the IRS treats most of it as ordinary income. Where you hold American Tower and SBA Communications could decide how much of that money ever r"
-      },
-      {
-        "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
-        "link": "https://www.barchart.com/story/news/9267318/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Sun, 13 Dec 2026",
-        "summary": "American Tower\u2019s CEO said SpaceX and AI traffic could create new demand for towers, with growth expected to accelerate in 2027 after a 2026 low point."
-      },
-      {
-        "title": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change##",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-stock-may-110857528.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Sat, 12 Dec 2026",
-        "summary": "American Tower has delivered mixed share returns in recent years, with the stock now around US$189, which puts fresh attention on whether that price still lines up with the cash the business is expect"
-      },
-      {
-        "title": "American Tower (AMT) Could Be 17% Undervalued After Chair Change And Dividend Reaffirmed",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-could-17-100910876.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Sat, 12 Dec 2026",
-        "summary": "American Tower (AMT) just paired a leadership shakeup with a cash decision that matters to income focused investors. The board named Kenneth R. Frank as chair and reaffirmed a quarterly dividend of $1"
-      },
-      {
-        "title": "Does Dividend Affirmation Change The Bull Case For American Tower (AMT)?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/does-dividend-affirmation-change-bull-081214843.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "Sat, 12 Dec 2026",
-        "summary": "American Tower Corporation declared a quarterly cash distribution of US$1.79 per share, payable on 1 February 2027 to holders of record on 29 December 2026, and confirmed Kenneth R. Frank as Board Cha"
-      },
-      {
-        "title": "American Tower (AMT) Stock Sinks As Market Gains: Here's Why - Eastern Progress",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkVUMHdvT2thSzB2ZnpJLURBc01DSkNvUm1QRVVReDdZS1R0Y0NnVnJIcGZjVzhXTmZPQjZMU3FCeDZIM3RXZUQ3NXQzRmJyRVRqWW9ZZ1M4dUV5RkhiWUVGNGVOcTk5cWN6WTUtWG9fVGRZTWQwVl95U0c5Y3lNRW1TR2VsYS1CcVhDR0xtcDFGNEVDZjMxYm5GdE5oSUJpUWNoOVpQUy1SU3VjV01GVExBVGE1aE4wd3RSLXdsa0duWWNHMW1QckRTRllXTHFXVVh6bA?oc=5",
-        "source": "Google News",
-        "published": "Sat, 19 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkVUMHdvT2thSzB2ZnpJLURBc01DSkNvUm1QRVVReDdZS1R0Y0NnVnJIcGZjVzhXTmZPQjZMU3FCeDZIM3RXZUQ3NXQzRmJyRVRqWW9ZZ1M4dUV5RkhiWUVGNGVOcTk5cWN6WTUtWG"
-      },
-      {
-        "title": "American Tower (AMT) Stock Could Be Undervalued Following Its 18% Five Year Slide - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzhKYU1icm96RUlxTGZMZ2ZwX3paUzFlNjR4ZDVaNmhIVFdCZFVzOXBQQXdtNjJ5S1JpYUZJelAyOEpvSm1xWVM1ZmphNWp2TUIxRzZHNklVZHBBTldXNmNQV21FZ1I0N3pCa3ZSU1ZlZTM4LVcxME1QaG5UU21BYVJ3SzZuQl9DQTc0aVlsdFRLNm1xakkwdFVOdw?oc=5",
-        "source": "Google News",
-        "published": "Wed, 25 Nov 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzhKYU1icm96RUlxTGZMZ2ZwX3paUzFlNjR4ZDVaNmhIVFdCZFVzOXBQQXdtNjJ5S1JpYUZJelAyOEpvSm1xWVM1ZmphNWp2TUIxRzZHNklVZHBBTldXNmNQV21FZ1I0N3pCa3ZSU1"
-      },
-      {
-        "title": "American Tower: Buy This Undervalued Dividend Giant Before Growth Accelerates (NYSE:AMT) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGhGMS1CRU8tX1RLZ2hXMGJEWVJaRnJ0eE1PcVJIVXdnbmlaS010WGJNUUZGSk45SFd4QjlCOThGendrTy1mcDdMaFhCYUczeGt5dHpHUDByeXVxZndLcFJoOUNnT2lKX0xHcHA5elpFRkJOMzRqSDJDdGFFcFRFeUFjSUU4LWluRTMyVWl1aUtYY0c0Nk0tbURvd0VYSWo4UUVaNzF5Nk9MeXIyWEw0Nnd5TlN1QkQ2?oc=5",
-        "source": "Google News",
-        "published": "Wed, 02 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGhGMS1CRU8tX1RLZ2hXMGJEWVJaRnJ0eE1PcVJIVXdnbmlaS010WGJNUUZGSk45SFd4QjlCOThGendrTy1mcDdMaFhCYUczeGt5dHpHUDByeXVxZndLcFJoOUNnT2lKX0xHcHA5el"
-      },
-      {
-        "title": "American Tower (AMT) Stock May Trade At A 36% Discount On Cash Flow - Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORWR3a3dkSnFzeWUxTXJzay1lYjl3S3NwcWQtSVZ4RmNzQWNyRG05MVEyaG5JdkZjRVNXN2FuSjR0OXZDOHJvTkdaU0M2emNhZFpsSGZoQUl3SHNMclhEb3FVTERmWmpCOG43RnZXeVBBOVduVkpWNEZ0RFB4dmtIQWNtRWtBSjRIQTZNUXlqSVowQnl4Rl95ekY4Y0hnMWswUk9FTGFrWFdBSzM3eG0xU182SDFUWkY4a2hHZHhFSG9GbkRvWmxKMnY3QVnSAdIBQVVfeXFMTUxpQ3llZjZwcWhFLUl5RFRQQTJ2c21ZR1RFc3k2VTBpT21lQ1VtcHFMN0xEeDQ2U1dDOTFnMVQxUWxZaUZfbWpTSE15WUg3cHRFXzRfMDFnWF9YMEk3VDVIc3lNendCYVo0R0E0ejIwT2hDT2FJX3R1Um9LaHZZYlZ5alRRcjNwSldfcGR4YUduT3FNeWxTWW9DeUNXeGpyZ2dNeUY5eTlaVUZ3Rk1rb1JxYzYyaFptRF9TUThFR0pLbnNTLU9EQndVWkpRblNYdllR?oc=5",
-        "source": "Google News",
-        "published": "Sun, 20 Dec 2026",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxORWR3a3dkSnFzeWUxTXJzay1lYjl3S3NwcWQtSVZ4RmNzQWNyRG05MVEyaG5JdkZjRVNXN2FuSjR0OXZDOHJvTkdaU0M2emNhZFpsSGZoQUl3SHNMclhEb3FVTERmWmpCOG43RnZXeV"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkxOWllXQ2JGbWZ4NWF6a3BKeEMwRHBjS2dIMHZKUzdrUW1hOVZMWkpUWEhOUy1FN0hRSnIyV1BUVkpaa2dwV2F0SEluWk12WGw2dnk2R2tOX2lHUExZckVmUXF1N1FnV2cyb1hPV2"
       }
     ]
   },
-  "generated_at_utc": "2026-12-24 00:08 UTC",
-  "generated_at_tw": "2026-12-24 08:08 TW"
+  "generated_at_utc": "2026-12-25 00:02 UTC",
+  "generated_at_tw": "2026-12-25 08:02 TW"
 }
