@@ -3,161 +3,166 @@
     {
       "ticker": "GOOG",
       "name": "Alphabet Inc.",
-      "price": 344.86,
-      "prev_price": 347.37,
-      "change_pct": -0.72,
+      "price": 277.18,
+      "prev_price": 281.75,
+      "change_pct": -1.62,
       "h52": 404.47,
-      "l52": 236.69,
-      "pct_from_high": -14.7,
-      "pct_from_low": 45.7,
+      "l52": 255.82,
+      "pct_from_high": -31.5,
+      "pct_from_low": 8.3,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "technicals": {
-        "rsi": 50.0,
+        "rsi": 49.0,
         "macd": {
-          "macd": 0.806,
-          "signal": 0.002,
-          "histogram": 0.803,
+          "macd": -1.025,
+          "signal": -2.807,
+          "histogram": 1.782,
           "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 341.83,
-        "vs_sma20": 0.9,
-        "sma50": 342.99,
-        "vs_sma50": 0.5,
-        "sma200": 337.84,
-        "vs_sma200": 2.1
-      },
-      "volume": {
-        "volume": 12085550,
-        "avg_volume": 17286537,
-        "ratio": 0.7,
-        "spike": false
-      },
-      "fundamentals": {
-        "pe": 17.3,
-        "fpe": 22.88,
-        "peg": 1.23,
-        "pb": 6.78,
-        "ps": 9.46,
-        "ev_ebitda": 23.93,
-        "roe": 48.7,
-        "roa": 13.0,
-        "profit_margin": 54.8,
-        "revenue_growth": 24.2,
-        "earnings_growth": 294.0,
-        "debt_equity": 18.86,
-        "current_ratio": 2.72,
-        "fcf": "22.67B",
-        "eps": 19.93,
-        "beta": 1.21,
-        "short_ratio": 3.28,
-        "inst_own": 62.1,
-        "insider_own": 0.5,
-        "short_float": 0.0,
-        "market_cap": "4.22T"
-      },
-      "earnings": null,
-      "options": {
-        "exp": "2026-10-09",
-        "iv": 24.1,
-        "delta": null,
-        "theta": null,
-        "gamma": null,
-        "csp": {
-          "strike": 342.5,
-          "premium": 1.23,
-          "iv": 22.2,
-          "exp": "2026-10-09"
-        }
-      },
-      "currency": "USD",
-      "signals": [
-        {
-          "icon": "\u2705",
-          "text": "Above 200-day MA ($337.84)",
-          "level": "positive"
-        }
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "name": "Rocket Lab Corporation",
-      "price": 68.4,
-      "prev_price": 71.92,
-      "change_pct": -4.89,
-      "h52": 151.0,
-      "l52": 37.57,
-      "pct_from_high": -54.7,
-      "pct_from_low": 82.1,
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "technicals": {
-        "rsi": 56.0,
-        "macd": {
-          "macd": 0.794,
-          "signal": 0.533,
-          "histogram": 0.261,
-          "trend": "Neutral"
-        }
-      },
-      "moving_averages": {
-        "sma20": 69.46,
-        "vs_sma20": -1.5,
-        "sma50": 70.46,
-        "vs_sma50": -2.9,
-        "sma200": 81.66,
+        "sma20": 278.11,
+        "vs_sma20": -0.3,
+        "sma50": 285.88,
+        "vs_sma50": -3.0,
+        "sma200": 330.58,
         "vs_sma200": -16.2
       },
       "volume": {
-        "volume": 21130439,
-        "avg_volume": 21442241,
-        "ratio": 0.99,
+        "volume": 7924524,
+        "avg_volume": 19899251,
+        "ratio": 0.4,
         "spike": false
       },
       "fundamentals": {
-        "pe": null,
-        "fpe": 1266.9,
-        "peg": null,
-        "pb": 11.72,
-        "ps": 56.86,
-        "ev_ebitda": -271.49,
-        "roe": -7.9,
-        "roa": -4.6,
-        "profit_margin": -21.5,
-        "revenue_growth": 62.0,
-        "earnings_growth": 0.0,
-        "debt_equity": 3.83,
-        "current_ratio": 5.48,
-        "fcf": "-251963632.0",
-        "eps": -0.27,
-        "beta": 2.94,
-        "short_ratio": 2.61,
-        "inst_own": 62.0,
-        "insider_own": 0.8,
-        "short_float": 7.3,
-        "market_cap": "43.74B"
+        "pe": 14.47,
+        "fpe": 17.92,
+        "peg": 0.49,
+        "pb": 5.17,
+        "ps": 7.23,
+        "ev_ebitda": 18.15,
+        "roe": 44.3,
+        "roa": 12.7,
+        "profit_margin": 50.0,
+        "revenue_growth": 24.7,
+        "earnings_growth": -26.2,
+        "debt_equity": 22.19,
+        "current_ratio": 2.79,
+        "fcf": "-1162499968.0",
+        "eps": 19.16,
+        "beta": 1.2,
+        "short_ratio": 2.36,
+        "inst_own": 61.7,
+        "insider_own": 0.5,
+        "short_float": 0.0,
+        "market_cap": "3.41T"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 58.0,
+        "exp": "2026-12-31",
+        "iv": 23.7,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 68.0,
-          "premium": 0.67,
-          "iv": 45.5,
-          "exp": "2026-10-09"
+          "strike": 275.0,
+          "premium": 1.07,
+          "iv": 24.8,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($81.66)",
+          "text": "Below 200-day MA ($330.58)",
+          "level": "negative"
+        }
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "price": 52.35,
+      "prev_price": 53.67,
+      "change_pct": -2.46,
+      "h52": 151.0,
+      "l52": 42.12,
+      "pct_from_high": -65.3,
+      "pct_from_low": 24.3,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "technicals": {
+        "rsi": 39.0,
+        "macd": {
+          "macd": -0.357,
+          "signal": 0.09,
+          "histogram": -0.446,
+          "trend": "Bearish"
+        }
+      },
+      "moving_averages": {
+        "sma20": 56.63,
+        "vs_sma20": -7.6,
+        "sma50": 55.29,
+        "vs_sma50": -5.3,
+        "sma200": 75.71,
+        "vs_sma200": -30.9
+      },
+      "volume": {
+        "volume": 8471197,
+        "avg_volume": 16039889,
+        "ratio": 0.53,
+        "spike": false
+      },
+      "fundamentals": {
+        "pe": null,
+        "fpe": 731.35,
+        "peg": null,
+        "pb": 5.77,
+        "ps": 39.95,
+        "ev_ebitda": -171.19,
+        "roe": -6.4,
+        "roa": -3.5,
+        "profit_margin": -25.7,
+        "revenue_growth": 72.7,
+        "earnings_growth": 0.0,
+        "debt_equity": 2.07,
+        "current_ratio": 8.55,
+        "fcf": "-221815376.0",
+        "eps": -0.37,
+        "beta": 3.16,
+        "short_ratio": 3.24,
+        "inst_own": 55.8,
+        "insider_own": 0.7,
+        "short_float": 7.5,
+        "market_cap": "35.23B"
+      },
+      "earnings": null,
+      "options": {
+        "exp": "2026-12-31",
+        "iv": 49.4,
+        "delta": null,
+        "theta": null,
+        "gamma": null,
+        "csp": {
+          "strike": 52.0,
+          "premium": 0.84,
+          "iv": 60.9,
+          "exp": "2026-12-31"
+        }
+      },
+      "currency": "USD",
+      "signals": [
+        {
+          "icon": "\ud83d\udcc9",
+          "text": "MACD bearish crossover",
+          "level": "negative"
+        },
+        {
+          "icon": "\u26d4",
+          "text": "Below 200-day MA ($75.71)",
           "level": "negative"
         }
       ]
@@ -165,85 +170,80 @@
     {
       "ticker": "SOFI",
       "name": "SoFi Technologies, Inc.",
-      "price": 15.61,
-      "prev_price": 15.66,
-      "change_pct": -0.32,
-      "h52": 32.73,
-      "l52": 14.88,
-      "pct_from_high": -52.3,
-      "pct_from_low": 4.9,
+      "price": 12.59,
+      "prev_price": 12.78,
+      "change_pct": -1.49,
+      "h52": 29.86,
+      "l52": 11.7,
+      "pct_from_high": -57.8,
+      "pct_from_low": 7.6,
       "sector": "Financial Services",
       "industry": "Credit Services",
       "technicals": {
-        "rsi": 26.0,
+        "rsi": 41.0,
         "macd": {
-          "macd": -0.529,
-          "signal": -0.478,
-          "histogram": -0.051,
+          "macd": -0.326,
+          "signal": -0.431,
+          "histogram": 0.104,
           "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 16.44,
-        "vs_sma20": -5.0,
-        "sma50": 17.41,
-        "vs_sma50": -10.3,
-        "sma200": 18.73,
-        "vs_sma200": -16.7
+        "sma20": 12.91,
+        "vs_sma20": -2.5,
+        "sma50": 14.24,
+        "vs_sma50": -11.6,
+        "sma200": 16.35,
+        "vs_sma200": -23.0
       },
       "volume": {
-        "volume": 49012190,
-        "avg_volume": 46972599,
-        "ratio": 1.04,
+        "volume": 30879182,
+        "avg_volume": 52991854,
+        "ratio": 0.58,
         "spike": false
       },
       "fundamentals": {
-        "pe": 31.86,
-        "fpe": 18.93,
-        "peg": 0.56,
-        "pb": 1.82,
-        "ps": 4.72,
+        "pe": 22.89,
+        "fpe": 13.99,
+        "peg": 5.0,
+        "pb": 1.45,
+        "ps": 3.49,
         "ev_ebitda": null,
-        "roe": 7.1,
-        "roa": 1.2,
-        "profit_margin": 14.9,
-        "revenue_growth": 42.6,
-        "earnings_growth": 40.4,
-        "debt_equity": 30.84,
-        "current_ratio": 1.1,
+        "roe": 7.4,
+        "roa": 1.3,
+        "profit_margin": 15.7,
+        "revenue_growth": 43.9,
+        "earnings_growth": 64.4,
+        "debt_equity": 35.25,
+        "current_ratio": 1.09,
         "fcf": "\u2014",
-        "eps": 0.49,
-        "beta": 2.33,
-        "short_ratio": 4.68,
-        "inst_own": 51.4,
+        "eps": 0.55,
+        "beta": 2.28,
+        "short_ratio": 3.51,
+        "inst_own": 52.0,
         "insider_own": 1.5,
-        "short_float": 14.8,
-        "market_cap": "20.16B"
+        "short_float": 17.0,
+        "market_cap": "16.34B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 25.4,
+        "exp": "2026-12-31",
+        "iv": 32.0,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 15.5,
-          "premium": 0.13,
-          "iv": 39.1,
-          "exp": "2026-10-09"
+          "strike": 12.5,
+          "premium": 0.09,
+          "iv": 37.9,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
-          "icon": "\ud83d\udfe1",
-          "text": "Near oversold \u2014 RSI 26",
-          "level": "caution"
-        },
-        {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($18.73)",
+          "text": "Below 200-day MA ($16.35)",
           "level": "negative"
         }
       ]
@@ -251,38 +251,38 @@
     {
       "ticker": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 56.95,
-      "prev_price": 60.01,
-      "change_pct": -5.1,
+      "price": 37.64,
+      "prev_price": 38.97,
+      "change_pct": -3.41,
       "h52": 81.34,
       "l52": 26.14,
-      "pct_from_high": -30.0,
-      "pct_from_low": 117.9,
+      "pct_from_high": -53.7,
+      "pct_from_low": 44.0,
       "sector": "\u2014",
       "industry": "\u2014",
       "technicals": {
-        "rsi": 44.0,
+        "rsi": 38.0,
         "macd": {
-          "macd": 0.583,
-          "signal": 1.01,
-          "histogram": -0.426,
+          "macd": -0.778,
+          "signal": -0.669,
+          "histogram": -0.109,
           "trend": "Bearish"
         }
       },
       "moving_averages": {
-        "sma20": 59.73,
-        "vs_sma20": -4.7,
-        "sma50": 57.19,
-        "vs_sma50": -0.4
+        "sma20": 40.8,
+        "vs_sma20": -7.7,
+        "sma50": 42.16,
+        "vs_sma50": -10.7
       },
       "volume": {
-        "volume": 32052458,
-        "avg_volume": 26712677,
-        "ratio": 1.2,
+        "volume": 19366129,
+        "avg_volume": 32339096,
+        "ratio": 0.6,
         "spike": false
       },
       "fundamentals": {
-        "pe": 11.54,
+        "pe": 5.96,
         "fpe": null,
         "peg": null,
         "pb": null,
@@ -306,16 +306,16 @@
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 40.1,
+        "exp": "2026-12-30",
+        "iv": 16.4,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 56.5,
-          "premium": 0.55,
-          "iv": 47.5,
-          "exp": "2026-10-09"
+          "strike": 37.5,
+          "premium": 0.11,
+          "iv": 24.4,
+          "exp": "2026-12-30"
         }
       },
       "currency": "USD",
@@ -330,95 +330,80 @@
     {
       "ticker": "IREN",
       "name": "IREN Limited",
-      "price": 35.71,
-      "prev_price": 38.69,
-      "change_pct": -7.7,
-      "h52": 76.87,
-      "l52": 28.93,
-      "pct_from_high": -53.5,
-      "pct_from_low": 23.4,
+      "price": 13.14,
+      "prev_price": 14.12,
+      "change_pct": -6.98,
+      "h52": 70.71,
+      "l52": 11.07,
+      "pct_from_high": -81.4,
+      "pct_from_low": 18.7,
       "sector": "Financial Services",
       "industry": "Capital Markets",
       "technicals": {
-        "rsi": 20.0,
+        "rsi": 44.0,
         "macd": {
-          "macd": -1.013,
-          "signal": -0.128,
-          "histogram": -0.885,
-          "trend": "Bearish"
+          "macd": -1.192,
+          "signal": -1.689,
+          "histogram": 0.497,
+          "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 42.85,
-        "vs_sma20": -16.7,
-        "sma50": 41.79,
-        "vs_sma50": -14.5,
-        "sma200": 45.62,
-        "vs_sma200": -21.7
+        "sma20": 13.51,
+        "vs_sma20": -2.8,
+        "sma50": 17.46,
+        "vs_sma50": -24.8,
+        "sma200": 38.07,
+        "vs_sma200": -65.5
       },
       "volume": {
-        "volume": 53513576,
-        "avg_volume": 36906668,
-        "ratio": 1.45,
+        "volume": 51429209,
+        "avg_volume": 70860480,
+        "ratio": 0.73,
         "spike": false
       },
       "fundamentals": {
         "pe": null,
-        "fpe": -8.97,
-        "peg": 3.11,
-        "pb": 3.24,
-        "ps": 19.9,
-        "ev_ebitda": 448.28,
-        "roe": -23.4,
+        "fpe": 48.65,
+        "peg": null,
+        "pb": 1.04,
+        "ps": 8.02,
+        "ev_ebitda": -413.82,
+        "roe": -33.8,
         "roa": -2.5,
-        "profit_margin": -99.4,
-        "revenue_growth": -26.7,
+        "profit_margin": -194.3,
+        "revenue_growth": -5.0,
         "earnings_growth": 0.0,
-        "debt_equity": 187.3,
-        "current_ratio": 3.55,
-        "fcf": "-4219297280.0",
-        "eps": -2.22,
-        "beta": 4.27,
-        "short_ratio": 2.0,
-        "inst_own": 63.7,
-        "insider_own": 3.3,
-        "short_float": 21.7,
-        "market_cap": "14.07B"
+        "debt_equity": 199.67,
+        "current_ratio": 1.6,
+        "fcf": "-8780918784.0",
+        "eps": -4.1,
+        "beta": 4.43,
+        "short_ratio": 1.58,
+        "inst_own": 66.1,
+        "insider_own": 6.5,
+        "short_float": 32.4,
+        "market_cap": "5.57B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 58.0,
+        "exp": "2026-12-31",
+        "iv": 83.6,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 35.5,
-          "premium": 0.48,
-          "iv": 55.5,
-          "exp": "2026-10-09"
+          "strike": 13.0,
+          "premium": 0.24,
+          "iv": 78.5,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
-          "icon": "\ud83d\udfe2",
-          "text": "Oversold \u2014 RSI 20",
-          "level": "opportunity"
-        },
-        {
-          "icon": "\ud83d\udcc9",
-          "text": "MACD bearish crossover",
-          "level": "negative"
-        },
-        {
-          "icon": "\ud83d\udca5",
-          "text": "Heavy drop: -7.7%",
-          "level": "negative"
-        },
-        {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($45.62)",
+          "text": "Below 200-day MA ($38.07)",
           "level": "negative"
         }
       ]
@@ -426,80 +411,74 @@
     {
       "ticker": "ATOM",
       "name": "Atomera Incorporated",
-      "price": 4.13,
-      "prev_price": 4.37,
-      "change_pct": -5.49,
+      "price": 2.27,
+      "prev_price": 2.29,
+      "change_pct": -0.87,
       "h52": 12.37,
-      "l52": 1.89,
-      "pct_from_high": -66.6,
-      "pct_from_low": 118.5,
+      "l52": 1.82,
+      "pct_from_high": -81.6,
+      "pct_from_low": 24.7,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "technicals": {
-        "rsi": 50.0,
+        "rsi": 56.0,
         "macd": {
-          "macd": -0.034,
-          "signal": -0.07,
-          "histogram": 0.036,
+          "macd": -0.08,
+          "signal": -0.134,
+          "histogram": 0.054,
           "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 4.27,
-        "vs_sma20": -3.4,
-        "sma50": 4.59,
-        "vs_sma50": -10.0,
-        "sma200": 5.42,
-        "vs_sma200": -23.8
+        "sma20": 2.2,
+        "vs_sma20": 3.4,
+        "sma50": 2.53,
+        "vs_sma50": -10.4,
+        "sma200": 5.18,
+        "vs_sma200": -56.2
       },
       "volume": {
-        "volume": 401477,
-        "avg_volume": 430258,
-        "ratio": 0.93,
+        "volume": 423057,
+        "avg_volume": 954862,
+        "ratio": 0.44,
         "spike": false
       },
       "fundamentals": {
         "pe": null,
-        "fpe": -7.79,
+        "fpe": -4.28,
         "peg": null,
-        "pb": 4.35,
-        "ps": 700.74,
-        "ev_ebitda": -5.9,
-        "roe": -76.8,
-        "roa": -45.7,
+        "pb": 2.71,
+        "ps": 405.11,
+        "ev_ebitda": -2.52,
+        "roe": -88.1,
+        "roa": -49.7,
         "profit_margin": 0.0,
         "revenue_growth": 0.0,
         "earnings_growth": 0.0,
-        "debt_equity": 3.14,
-        "current_ratio": 17.02,
-        "fcf": "-7217250.0",
-        "eps": -0.65,
-        "beta": 2.04,
-        "short_ratio": 14.29,
-        "inst_own": 55.2,
-        "insider_own": 3.4,
-        "short_float": 17.2,
-        "market_cap": "161.17M"
+        "debt_equity": 8.93,
+        "current_ratio": 7.35,
+        "fcf": "-6797500.0",
+        "eps": -0.63,
+        "beta": 2.23,
+        "short_ratio": 5.26,
+        "inst_own": 49.8,
+        "insider_own": 3.3,
+        "short_float": 14.4,
+        "market_cap": "88.72M"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-16",
-        "iv": 107.8,
+        "exp": "2027-01-15",
+        "iv": 121.1,
         "delta": null,
         "theta": null,
-        "gamma": null,
-        "csp": {
-          "strike": 2.5,
-          "premium": 0.02,
-          "iv": 203.1,
-          "exp": "2026-10-16"
-        }
+        "gamma": null
       },
       "currency": "USD",
       "signals": [
         {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($5.42)",
+          "text": "Below 200-day MA ($5.18)",
           "level": "negative"
         }
       ]
@@ -507,36 +486,36 @@
     {
       "ticker": "SCO",
       "name": "ProShares UltraShort Bloomberg Crude Oil",
-      "price": 18.52,
-      "prev_price": 19.38,
-      "change_pct": -4.44,
-      "h52": 84.16,
-      "l52": 18.42,
-      "pct_from_high": -78.0,
-      "pct_from_low": 0.5,
+      "price": 22.44,
+      "prev_price": 21.38,
+      "change_pct": 4.98,
+      "h52": 81.84,
+      "l52": 15.26,
+      "pct_from_high": -72.6,
+      "pct_from_low": 47.1,
       "sector": "\u2014",
       "industry": "\u2014",
       "technicals": {
-        "rsi": 37.0,
+        "rsi": 60.0,
         "macd": {
-          "macd": -1.084,
-          "signal": -1.173,
-          "histogram": 0.089,
-          "trend": "Neutral"
+          "macd": 0.348,
+          "signal": 0.346,
+          "histogram": 0.002,
+          "trend": "Bullish"
         }
       },
       "moving_averages": {
-        "sma20": 19.96,
-        "vs_sma20": -7.2,
-        "sma50": 23.16,
-        "vs_sma50": -20.0,
-        "sma200": 37.53,
-        "vs_sma200": -50.7
+        "sma20": 21.02,
+        "vs_sma20": 6.8,
+        "sma50": 19.67,
+        "vs_sma50": 14.1,
+        "sma200": 25.03,
+        "vs_sma200": -10.3
       },
       "volume": {
-        "volume": 9783807,
-        "avg_volume": 6871930,
-        "ratio": 1.42,
+        "volume": 2075770,
+        "avg_volume": 2214153,
+        "ratio": 0.94,
         "spike": false
       },
       "fundamentals": {
@@ -564,23 +543,28 @@
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 53.1,
+        "exp": "2026-12-31",
+        "iv": 41.8,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 18.5,
-          "premium": 0.21,
-          "iv": 47.7,
-          "exp": "2026-10-09"
+          "strike": 22.0,
+          "premium": 0.2,
+          "iv": 58.2,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
+          "icon": "\ud83d\udcc8",
+          "text": "MACD bullish crossover",
+          "level": "positive"
+        },
+        {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($37.53)",
+          "text": "Below 200-day MA ($25.03)",
           "level": "negative"
         }
       ]
@@ -588,90 +572,85 @@
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 198.78,
-      "prev_price": 194.12,
-      "change_pct": 2.4,
-      "h52": 207.52,
+      "price": 209.77,
+      "prev_price": 208.53,
+      "change_pct": 0.59,
+      "h52": 216.18,
       "l52": 106.37,
-      "pct_from_high": -4.2,
-      "pct_from_low": 86.9,
+      "pct_from_high": -3.0,
+      "pct_from_low": 97.2,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "technicals": {
-        "rsi": 80.0,
+        "rsi": 71.0,
         "macd": {
-          "macd": 6.072,
-          "signal": 5.646,
-          "histogram": 0.427,
-          "trend": "Bullish"
+          "macd": 9.296,
+          "signal": 7.234,
+          "histogram": 2.062,
+          "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 184.91,
-        "vs_sma20": 7.5,
-        "sma50": 175.24,
-        "vs_sma50": 13.4,
-        "sma200": 152.26,
-        "vs_sma200": 30.6
+        "sma20": 192.22,
+        "vs_sma20": 9.1,
+        "sma50": 181.47,
+        "vs_sma50": 15.6,
+        "sma200": 159.76,
+        "vs_sma200": 31.3
       },
       "volume": {
-        "volume": 40600724,
-        "avg_volume": 22906321,
-        "ratio": 1.77,
+        "volume": 14406729,
+        "avg_volume": 17407221,
+        "ratio": 0.83,
         "spike": false
       },
       "fundamentals": {
-        "pe": 171.36,
-        "fpe": 84.64,
-        "peg": 1.66,
-        "pb": 48.86,
-        "ps": 77.6,
-        "ev_ebitda": 171.78,
-        "roe": 38.1,
-        "roa": 17.3,
-        "profit_margin": 49.0,
-        "revenue_growth": 92.8,
-        "earnings_growth": 215.4,
-        "debt_equity": 2.14,
-        "current_ratio": 7.23,
-        "fcf": "2.16B",
-        "eps": 1.16,
-        "beta": 1.6,
-        "short_ratio": 2.08,
-        "inst_own": 64.7,
+        "pe": 138.0,
+        "fpe": 81.74,
+        "peg": 1.41,
+        "pb": 45.0,
+        "ps": 69.35,
+        "ev_ebitda": 146.7,
+        "roe": 40.9,
+        "roa": 19.3,
+        "profit_margin": 50.3,
+        "revenue_growth": 95.9,
+        "earnings_growth": 144.4,
+        "debt_equity": 1.99,
+        "current_ratio": 7.1,
+        "fcf": "2.65B",
+        "eps": 1.52,
+        "beta": 1.64,
+        "short_ratio": 2.53,
+        "inst_own": 66.8,
         "insider_own": 3.5,
-        "short_float": 2.8,
-        "market_cap": "477.68B"
+        "short_float": 2.3,
+        "market_cap": "505.43B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 32.6,
+        "exp": "2026-12-31",
+        "iv": 31.7,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 197.5,
-          "premium": 1.58,
-          "iv": 37.1,
-          "exp": "2026-10-09"
+          "strike": 207.5,
+          "premium": 1.25,
+          "iv": 36.4,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
-          "icon": "\ud83d\udd34",
-          "text": "Overbought \u2014 RSI 80",
-          "level": "warning"
-        },
-        {
-          "icon": "\ud83d\udcc8",
-          "text": "MACD bullish crossover",
-          "level": "positive"
+          "icon": "\ud83d\udfe0",
+          "text": "Near overbought \u2014 RSI 71",
+          "level": "caution"
         },
         {
           "icon": "\u2705",
-          "text": "Above 200-day MA ($152.26)",
+          "text": "Above 200-day MA ($159.76)",
           "level": "positive"
         }
       ]
@@ -679,80 +658,85 @@
     {
       "ticker": "LULU",
       "name": "lululemon athletica inc.",
-      "price": 92.68,
-      "prev_price": 91.88,
-      "change_pct": 0.87,
-      "h52": 225.98,
-      "l52": 90.38,
-      "pct_from_high": -59.0,
-      "pct_from_low": 2.5,
+      "price": 98.46,
+      "prev_price": 97.78,
+      "change_pct": 0.7,
+      "h52": 217.22,
+      "l52": 87.81,
+      "pct_from_high": -54.7,
+      "pct_from_low": 12.1,
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "technicals": {
-        "rsi": 36.0,
+        "rsi": 48.0,
         "macd": {
-          "macd": -4.591,
-          "signal": -4.491,
-          "histogram": -0.1,
-          "trend": "Neutral"
+          "macd": -1.568,
+          "signal": -2.483,
+          "histogram": 0.915,
+          "trend": "Bullish"
         }
       },
       "moving_averages": {
-        "sma20": 97.83,
-        "vs_sma20": -5.3,
-        "sma50": 109.93,
-        "vs_sma50": -15.7,
-        "sma200": 142.62,
-        "vs_sma200": -35.0
+        "sma20": 95.92,
+        "vs_sma20": 2.7,
+        "sma50": 101.94,
+        "vs_sma50": -3.4,
+        "sma200": 118.07,
+        "vs_sma200": -16.6
       },
       "volume": {
-        "volume": 4311591,
-        "avg_volume": 5132489,
-        "ratio": 0.84,
+        "volume": 1701504,
+        "avg_volume": 4117675,
+        "ratio": 0.41,
         "spike": false
       },
       "fundamentals": {
-        "pe": 7.63,
-        "fpe": 10.68,
-        "peg": 0.94,
-        "pb": 2.16,
-        "ps": 0.92,
-        "ev_ebitda": 4.58,
-        "roe": 30.9,
-        "roa": 14.4,
-        "profit_margin": 12.8,
-        "revenue_growth": -4.3,
-        "earnings_growth": -5.9,
-        "debt_equity": 44.69,
-        "current_ratio": 2.19,
-        "fcf": "1.15B",
-        "eps": 12.15,
-        "beta": 0.92,
-        "short_ratio": 1.92,
-        "inst_own": 80.4,
-        "insider_own": 4.5,
-        "short_float": 13.1,
-        "market_cap": "10.26B"
+        "pe": 8.71,
+        "fpe": 13.11,
+        "peg": 0.77,
+        "pb": 2.28,
+        "ps": 0.98,
+        "ev_ebitda": 5.39,
+        "roe": 28.3,
+        "roa": 11.9,
+        "profit_margin": 12.0,
+        "revenue_growth": -8.7,
+        "earnings_growth": -32.8,
+        "debt_equity": 46.18,
+        "current_ratio": 2.09,
+        "fcf": "1.07B",
+        "eps": 11.31,
+        "beta": 0.84,
+        "short_ratio": 3.04,
+        "inst_own": 83.4,
+        "insider_own": 4.7,
+        "short_float": 11.7,
+        "market_cap": "10.63B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 36.2,
+        "exp": "2026-12-31",
+        "iv": 45.4,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 92.0,
-          "premium": 0.57,
-          "iv": 34.9,
-          "exp": "2026-10-09"
+          "strike": 98.0,
+          "premium": 0.42,
+          "iv": 30.4,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
+          "icon": "\ud83d\udcc8",
+          "text": "MACD bullish crossover",
+          "level": "positive"
+        },
+        {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($142.62)",
+          "text": "Below 200-day MA ($118.07)",
           "level": "negative"
         }
       ]
@@ -760,240 +744,73 @@
     {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
-      "price": 139.74,
-      "prev_price": 137.87,
-      "change_pct": 1.36,
-      "h52": 192.97,
-      "l52": 81.24,
-      "pct_from_high": -27.6,
-      "pct_from_low": 72.0,
+      "price": 80.86,
+      "prev_price": 80.25,
+      "change_pct": 0.76,
+      "h52": 159.5,
+      "l52": 74.24,
+      "pct_from_high": -49.3,
+      "pct_from_low": 8.9,
       "sector": "Technology",
       "industry": "Software - Application",
       "technicals": {
-        "rsi": 56.0,
+        "rsi": 43.0,
         "macd": {
-          "macd": 1.501,
-          "signal": 1.704,
-          "histogram": -0.203,
-          "trend": "Neutral"
-        }
-      },
-      "moving_averages": {
-        "sma20": 136.93,
-        "vs_sma20": 2.1,
-        "sma50": 131.61,
-        "vs_sma50": 6.2,
-        "sma200": 115.41,
-        "vs_sma200": 21.1
-      },
-      "volume": {
-        "volume": 9108549,
-        "avg_volume": 10956832,
-        "ratio": 0.83,
-        "spike": false
-      },
-      "fundamentals": {
-        "pe": 87.34,
-        "fpe": 27.92,
-        "peg": 0.99,
-        "pb": 11.54,
-        "ps": 9.81,
-        "ev_ebitda": 50.51,
-        "roe": 14.2,
-        "roa": 4.2,
-        "profit_margin": 11.3,
-        "revenue_growth": 24.0,
-        "earnings_growth": -21.9,
-        "debt_equity": 67.54,
-        "current_ratio": 0.7,
-        "fcf": "5.15B",
-        "eps": 1.6,
-        "beta": 0.99,
-        "short_ratio": 1.72,
-        "inst_own": 84.7,
-        "insider_own": 0.2,
-        "short_float": 2.8,
-        "market_cap": "144.47B"
-      },
-      "earnings": null,
-      "options": {
-        "exp": "2026-10-09",
-        "iv": 39.4,
-        "delta": null,
-        "theta": null,
-        "gamma": null,
-        "csp": {
-          "strike": 139.0,
-          "premium": 1.44,
-          "iv": 41.2,
-          "exp": "2026-10-09"
-        }
-      },
-      "currency": "USD",
-      "signals": [
-        {
-          "icon": "\u2705",
-          "text": "Above 200-day MA ($115.41)",
-          "level": "positive"
-        }
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "price": 176.01,
-      "prev_price": 177.12,
-      "change_pct": -0.63,
-      "h52": 259.92,
-      "l52": 121.99,
-      "pct_from_high": -32.3,
-      "pct_from_low": 44.3,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "technicals": {
-        "rsi": 49.0,
-        "macd": {
-          "macd": 1.287,
-          "signal": 3.594,
-          "histogram": -2.308,
-          "trend": "Bearish"
-        }
-      },
-      "moving_averages": {
-        "sma20": 186.23,
-        "vs_sma20": -5.5,
-        "sma50": 172.2,
-        "vs_sma50": 2.2,
-        "sma200": 167.98,
-        "vs_sma200": 4.8
-      },
-      "volume": {
-        "volume": 9136116,
-        "avg_volume": 13752900,
-        "ratio": 0.66,
-        "spike": false
-      },
-      "fundamentals": {
-        "pe": 20.37,
-        "fpe": 17.25,
-        "peg": 0.8,
-        "pb": 6.73,
-        "ps": 4.26,
-        "ev_ebitda": 16.08,
-        "roe": 33.8,
-        "roa": 11.6,
-        "profit_margin": 21.0,
-        "revenue_growth": -4.0,
-        "earnings_growth": -23.0,
-        "debt_equity": 55.21,
-        "current_ratio": 2.02,
-        "fcf": "10.24B",
-        "eps": 8.64,
-        "beta": 1.65,
-        "short_ratio": 3.34,
-        "inst_own": 83.1,
-        "insider_own": 0.1,
-        "short_float": 4.0,
-        "market_cap": "187.95B"
-      },
-      "earnings": null,
-      "options": {
-        "exp": "2026-10-09",
-        "iv": 21.9,
-        "delta": null,
-        "theta": null,
-        "gamma": null,
-        "csp": {
-          "strike": 175.0,
-          "premium": 2.07,
-          "iv": 50.6,
-          "exp": "2026-10-09"
-        }
-      },
-      "currency": "USD",
-      "signals": [
-        {
-          "icon": "\ud83d\udcc9",
-          "text": "MACD bearish crossover",
-          "level": "negative"
-        },
-        {
-          "icon": "\u2705",
-          "text": "Above 200-day MA ($167.98)",
-          "level": "positive"
-        }
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "price": 71.57,
-      "prev_price": 69.7,
-      "change_pct": 2.68,
-      "h52": 124.86,
-      "l52": 65.08,
-      "pct_from_high": -42.7,
-      "pct_from_low": 10.0,
-      "sector": "Communication Services",
-      "industry": "Entertainment",
-      "technicals": {
-        "rsi": 49.0,
-        "macd": {
-          "macd": -2.089,
-          "signal": -2.111,
-          "histogram": 0.022,
+          "macd": -4.909,
+          "signal": -6.404,
+          "histogram": 1.494,
           "trend": "Bullish"
         }
       },
       "moving_averages": {
-        "sma20": 72.02,
-        "vs_sma20": -0.6,
-        "sma50": 75.38,
-        "vs_sma50": -5.1,
-        "sma200": 83.57,
-        "vs_sma200": -14.4
+        "sma20": 80.89,
+        "vs_sma20": -0.0,
+        "sma50": 99.19,
+        "vs_sma50": -18.5,
+        "sma200": 109.84,
+        "vs_sma200": -26.4
       },
       "volume": {
-        "volume": 42975647,
-        "avg_volume": 37227882,
-        "ratio": 1.15,
+        "volume": 9405880,
+        "avg_volume": 18601764,
+        "ratio": 0.51,
         "spike": false
       },
       "fundamentals": {
-        "pe": 22.51,
-        "fpe": 18.8,
-        "peg": 1.17,
-        "pb": 9.88,
-        "ps": 6.16,
-        "ev_ebitda": 20.22,
-        "roe": 49.5,
-        "roa": 16.1,
-        "profit_margin": 28.2,
-        "revenue_growth": 13.4,
-        "earnings_growth": 11.1,
-        "debt_equity": 55.24,
-        "current_ratio": 1.14,
-        "fcf": "25.39B",
-        "eps": 3.18,
-        "beta": 1.61,
-        "short_ratio": 3.44,
-        "inst_own": 84.1,
-        "insider_own": 0.6,
-        "short_float": 2.3,
-        "market_cap": "298.01B"
+        "pe": 58.17,
+        "fpe": 16.9,
+        "peg": 1.28,
+        "pb": 6.41,
+        "ps": 5.44,
+        "ev_ebitda": 26.93,
+        "roe": 11.8,
+        "roa": 4.6,
+        "profit_margin": 9.4,
+        "revenue_growth": 20.5,
+        "earnings_growth": -44.2,
+        "debt_equity": 64.26,
+        "current_ratio": 0.72,
+        "fcf": "5.75B",
+        "eps": 1.39,
+        "beta": 1.02,
+        "short_ratio": 1.31,
+        "inst_own": 85.4,
+        "insider_own": 0.2,
+        "short_float": 2.4,
+        "market_cap": "83.93B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 23.3,
+        "exp": "2026-12-31",
+        "iv": 37.6,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 71.0,
-          "premium": 0.29,
-          "iv": 25.0,
-          "exp": "2026-10-09"
+          "strike": 80.0,
+          "premium": 0.45,
+          "iv": 37.2,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
@@ -1005,7 +822,169 @@
         },
         {
           "icon": "\u26d4",
-          "text": "Below 200-day MA ($83.57)",
+          "text": "Below 200-day MA ($109.84)",
+          "level": "negative"
+        }
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "price": 160.35,
+      "prev_price": 163.08,
+      "change_pct": -1.67,
+      "h52": 259.92,
+      "l52": 121.99,
+      "pct_from_high": -38.3,
+      "pct_from_low": 31.4,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "technicals": {
+        "rsi": 49.0,
+        "macd": {
+          "macd": -0.661,
+          "signal": -1.397,
+          "histogram": 0.735,
+          "trend": "Neutral"
+        }
+      },
+      "moving_averages": {
+        "sma20": 160.51,
+        "vs_sma20": -0.1,
+        "sma50": 166.02,
+        "vs_sma50": -3.4,
+        "sma200": 172.03,
+        "vs_sma200": -6.8
+      },
+      "volume": {
+        "volume": 2371565,
+        "avg_volume": 8986368,
+        "ratio": 0.26,
+        "spike": false
+      },
+      "fundamentals": {
+        "pe": 12.63,
+        "fpe": 13.14,
+        "peg": 1.28,
+        "pb": 5.65,
+        "ps": 3.98,
+        "ev_ebitda": 17.21,
+        "roe": 52.8,
+        "roa": 10.1,
+        "profit_margin": 31.6,
+        "revenue_growth": -8.4,
+        "earnings_growth": 0.0,
+        "debt_equity": 52.6,
+        "current_ratio": 1.86,
+        "fcf": "9.11B",
+        "eps": 12.7,
+        "beta": 1.73,
+        "short_ratio": 3.45,
+        "inst_own": 82.2,
+        "insider_own": 0.1,
+        "short_float": 4.2,
+        "market_cap": "171.58B"
+      },
+      "earnings": null,
+      "options": {
+        "exp": "2026-12-31",
+        "iv": 32.7,
+        "delta": null,
+        "theta": null,
+        "gamma": null,
+        "csp": {
+          "strike": 160.0,
+          "premium": 1.61,
+          "iv": 37.7,
+          "exp": "2026-12-31"
+        }
+      },
+      "currency": "USD",
+      "signals": [
+        {
+          "icon": "\u26d4",
+          "text": "Below 200-day MA ($172.03)",
+          "level": "negative"
+        }
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "price": 62.33,
+      "prev_price": 63.03,
+      "change_pct": -1.11,
+      "h52": 108.95,
+      "l52": 56.56,
+      "pct_from_high": -42.8,
+      "pct_from_low": 10.2,
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "technicals": {
+        "rsi": 58.0,
+        "macd": {
+          "macd": 0.562,
+          "signal": 0.112,
+          "histogram": 0.449,
+          "trend": "Neutral"
+        }
+      },
+      "moving_averages": {
+        "sma20": 61.22,
+        "vs_sma20": 1.8,
+        "sma50": 61.93,
+        "vs_sma50": 0.6,
+        "sma200": 76.49,
+        "vs_sma200": -18.5
+      },
+      "volume": {
+        "volume": 16343048,
+        "avg_volume": 39046032,
+        "ratio": 0.42,
+        "spike": false
+      },
+      "fundamentals": {
+        "pe": 18.02,
+        "fpe": 16.59,
+        "peg": 0.71,
+        "pb": 8.74,
+        "ps": 5.15,
+        "ev_ebitda": 16.8,
+        "roe": 53.5,
+        "roa": 17.1,
+        "profit_margin": 29.7,
+        "revenue_growth": 11.8,
+        "earnings_growth": 47.5,
+        "debt_equity": 59.86,
+        "current_ratio": 1.07,
+        "fcf": "25.48B",
+        "eps": 3.46,
+        "beta": 1.59,
+        "short_ratio": 2.33,
+        "inst_own": 82.8,
+        "insider_own": 0.6,
+        "short_float": 2.2,
+        "market_cap": "255.97B"
+      },
+      "earnings": null,
+      "options": {
+        "exp": "2026-12-31",
+        "iv": 32.6,
+        "delta": null,
+        "theta": null,
+        "gamma": null,
+        "csp": {
+          "strike": 62.0,
+          "premium": 0.23,
+          "iv": 19.7,
+          "exp": "2026-12-31"
+        }
+      },
+      "currency": "USD",
+      "signals": [
+        {
+          "icon": "\u26d4",
+          "text": "Below 200-day MA ($76.49)",
           "level": "negative"
         }
       ]
@@ -1013,170 +992,155 @@
     {
       "ticker": "MCD",
       "name": "McDonald's Corporation",
-      "price": 236.87,
-      "prev_price": 230.88,
-      "change_pct": 2.59,
+      "price": 288.92,
+      "prev_price": 290.14,
+      "change_pct": -0.42,
       "h52": 341.75,
       "l52": 229.2,
-      "pct_from_high": -30.7,
-      "pct_from_low": 3.3,
+      "pct_from_high": -15.5,
+      "pct_from_low": 26.1,
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
       "technicals": {
-        "rsi": 33.0,
+        "rsi": 62.0,
         "macd": {
-          "macd": -6.923,
-          "signal": -7.203,
-          "histogram": 0.28,
-          "trend": "Bullish"
+          "macd": 4.076,
+          "signal": 4.104,
+          "histogram": -0.029,
+          "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 240.68,
-        "vs_sma20": -1.6,
-        "sma50": 255.44,
-        "vs_sma50": -7.3,
-        "sma200": 284.8,
-        "vs_sma200": -16.8
+        "sma20": 283.84,
+        "vs_sma20": 1.8,
+        "sma50": 273.48,
+        "vs_sma50": 5.6,
+        "sma200": 270.86,
+        "vs_sma200": 6.7
       },
       "volume": {
-        "volume": 7367841,
-        "avg_volume": 6419037,
-        "ratio": 1.15,
+        "volume": 827754,
+        "avg_volume": 3743307,
+        "ratio": 0.22,
         "spike": false
       },
       "fundamentals": {
-        "pe": 19.24,
-        "fpe": 17.18,
-        "peg": 2.45,
-        "pb": -163.81,
-        "ps": 6.05,
-        "ev_ebitda": 14.54,
+        "pe": 22.86,
+        "fpe": 21.21,
+        "peg": 4.22,
+        "pb": -594.48,
+        "ps": 7.34,
+        "ev_ebitda": 17.12,
         "roe": 0.0,
         "roa": 13.2,
-        "profit_margin": 31.7,
-        "revenue_growth": 3.7,
-        "earnings_growth": 5.7,
+        "profit_margin": 32.4,
+        "revenue_growth": 1.1,
+        "earnings_growth": 10.4,
         "debt_equity": null,
-        "current_ratio": 1.08,
-        "fcf": "6.26B",
-        "eps": 12.31,
-        "beta": 0.45,
-        "short_ratio": 2.82,
-        "inst_own": 76.4,
+        "current_ratio": 1.23,
+        "fcf": "5.67B",
+        "eps": 12.64,
+        "beta": 0.4,
+        "short_ratio": 2.99,
+        "inst_own": 76.1,
         "insider_own": 0.3,
-        "short_float": 1.9,
-        "market_cap": "167.62B"
+        "short_float": 2.1,
+        "market_cap": "203.91B"
       },
       "earnings": null,
       "options": {
-        "exp": "2026-10-09",
-        "iv": 20.2,
+        "exp": "2026-12-31",
+        "iv": 15.6,
         "delta": null,
         "theta": null,
         "gamma": null,
         "csp": {
-          "strike": 235.0,
-          "premium": 0.5,
-          "iv": 20.8,
-          "exp": "2026-10-09"
+          "strike": 287.5,
+          "premium": 0.6,
+          "iv": 15.1,
+          "exp": "2026-12-31"
         }
       },
       "currency": "USD",
       "signals": [
         {
-          "icon": "\ud83d\udfe1",
-          "text": "Near oversold \u2014 RSI 33",
-          "level": "caution"
-        },
-        {
-          "icon": "\ud83d\udcc8",
-          "text": "MACD bullish crossover",
+          "icon": "\u2705",
+          "text": "Above 200-day MA ($270.86)",
           "level": "positive"
-        },
-        {
-          "icon": "\u26d4",
-          "text": "Below 200-day MA ($284.8)",
-          "level": "negative"
         }
       ]
     },
     {
       "ticker": "2884.TW",
       "name": "E.SUN Financial Holding Company, Ltd.",
-      "price": 45.0,
-      "prev_price": 45.75,
-      "change_pct": -1.64,
-      "h52": 47.35,
-      "l52": 29.4,
-      "pct_from_high": -5.0,
-      "pct_from_low": 53.1,
+      "price": NaN,
+      "prev_price": 36.2,
+      "change_pct": NaN,
+      "h52": 50.1,
+      "l52": 30.65,
+      "pct_from_high": NaN,
+      "pct_from_low": NaN,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
       "technicals": {
-        "rsi": 38.0,
+        "rsi": 26.0,
         "macd": {
-          "macd": 1.008,
-          "signal": 1.371,
-          "histogram": -0.363,
-          "trend": "Bearish"
+          "macd": -1.543,
+          "signal": -1.573,
+          "histogram": 0.03,
+          "trend": "Neutral"
         }
       },
       "moving_averages": {
-        "sma20": 45.63,
-        "vs_sma20": -1.4,
-        "sma50": 41.61,
-        "vs_sma50": 8.1,
-        "sma200": 34.51,
-        "vs_sma200": 30.4
+        "sma20": null,
+        "vs_sma20": null,
+        "sma50": null,
+        "vs_sma50": null,
+        "sma200": null,
+        "vs_sma200": null
       },
       "volume": {
-        "volume": 15178786,
-        "avg_volume": 33692027,
-        "ratio": 0.45,
+        "volume": 14572516,
+        "avg_volume": 31850773,
+        "ratio": 0.46,
         "spike": false
       },
       "fundamentals": {
-        "pe": 21.23,
-        "fpe": 16.45,
-        "peg": 2.48,
-        "pb": 2.59,
-        "ps": 8.38,
+        "pe": 14.8,
+        "fpe": 13.11,
+        "peg": 1.03,
+        "pb": 1.87,
+        "ps": 6.62,
         "ev_ebitda": null,
-        "roe": 14.7,
-        "roa": 0.9,
-        "profit_margin": 40.9,
-        "revenue_growth": 34.4,
-        "earnings_growth": 42.9,
+        "roe": 13.4,
+        "roa": 0.7,
+        "profit_margin": 41.3,
+        "revenue_growth": 14.6,
+        "earnings_growth": 15.0,
         "debt_equity": null,
         "current_ratio": null,
         "fcf": "\u2014",
-        "eps": 2.12,
-        "beta": 0.3,
+        "eps": 2.49,
+        "beta": 0.29,
         "short_ratio": null,
-        "inst_own": 30.1,
+        "inst_own": 31.6,
         "insider_own": 5.1,
         "short_float": 0.0,
-        "market_cap": "798.84B"
+        "market_cap": "653.11B"
       },
       "earnings": null,
       "options": null,
       "currency": "TWD",
       "signals": [
         {
-          "icon": "\ud83d\udcc9",
-          "text": "MACD bearish crossover",
-          "level": "negative"
-        },
-        {
-          "icon": "\u2705",
-          "text": "Above 200-day MA ($34.51)",
-          "level": "positive"
+          "icon": "\ud83d\udfe1",
+          "text": "Near oversold \u2014 RSI 26",
+          "level": "caution"
         }
       ]
     }
   ],
-  "generated_at_utc": "2026-10-08 20:00 UTC",
-  "generated_at_tw": "2026-10-09 04:00 TW",
+  "generated_at_utc": "2026-12-30 20:00 UTC",
+  "generated_at_tw": "2026-12-31 04:00 TW",
   "ticker_count": 14
 }
